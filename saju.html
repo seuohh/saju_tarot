@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>무료 사주풀이/타로/관상/작명 - 인생이 힘들면 이름을 바꿔봐!</title>
 <meta name="description" content="인생이 힘들면 이름을 바꿔봐! 생년월일시만 입력하면 사주에 부족한 기운을 채워주는 새 이름을 한국·중국·일본·서양식 작명법으로 계산해 추천해드립니다. 사주팔자·대운·용신과 오행 균형, 직업·연애·재물·가족·건강 운세, 78장 정통 타로카드, AI 관상 분석까지 한 곳에서 무료로 즐겨보세요.">
-<meta name="keywords" content="사주, 사주팔자, 사주풀이, 무료사주, 타로, 타로카드, 오늘의 타로, 무료 타로, tarot, tarot card reading, 관상, 오늘의 관상, 얼굴 관상, AI 관상, face reading, physiognomy, 작명, 무료 작명, 오늘의 작명, 개명, 이름 짓기, 이름풀이, 성명학, 발음오행, 자원오행, 수리 81격, 영어 이름 짓기, 일본 이름, 중국 이름, 서양 이름, korean name, japanese name, chinese name, western name, name generator, numerology name, baby name, 오행, 일주, 대운, 용신, 신강신약">
+<meta name="keywords" content="사주, 사주팔자, 사주풀이, 무료사주, 타로, 타로카드, 오늘의 타로, 무료 타로, tarot, tarot card reading, 관상, 오늘의 관상, 얼굴 관상, AI 관상, face reading, physiognomy, 작명, 무료 작명, 오늘의 작명, 개명, 이름 짓기, 이름풀이, 성명학, 발음오행, 자원오행, 수리 81격, 영어 이름 짓기, 일본 이름, 중국 이름, 서양 이름, korean name, japanese name, chinese name, western name, name generator, numerology name, baby name, 오행, 일주, 대운, 용신, 신강신약, 연인 찾기, 연애운, 인연 시기, 도화살, 꿈 해몽, 무료 꿈해몽, 꿈풀이, 태몽, 전생, 전생 테스트, 나의 전생, 길일, 택일, 이사 길일, 결혼 길일, 개업 길일, dream interpretation, past life, lucky days">
 <meta name="robots" content="index, follow">
 <meta name="naver-site-verification" content="a5eb03fb3d33a94ed31495028fa08a2ccfb3a4eb" />
 <meta name="theme-color" content="#0B0A08" id="metaThemeColor">
@@ -374,21 +374,6 @@ footer .fcopy{margin-top:10px;}
 footer .visitor-counter{margin-top:6px;font-size:var(--fs-tiny);color:var(--ink-soft);opacity:0.8;}
 footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
-/* ---- ads ---- */
-.ad-slot{
-  margin:24px auto 0;max-width:560px;padding:12px 16px;
-  border:1px dashed var(--line-strong);border-radius:10px;
-  color:var(--ink-soft);font-size:var(--fs-tiny);text-align:center;
-  text-transform:uppercase;letter-spacing:0.08em;
-}
-.ad-slot.wide{max-width:none;}
-.ad-slot-cta{
-  display:block;margin:8px auto 0;max-width:560px;
-  font-size:var(--fs-tiny);color:var(--ink-soft);text-align:center;
-  text-transform:none;letter-spacing:normal;
-}
-.ad-slot-cta a{color:var(--accent);text-decoration:none;}
-.ad-slot-cta a:hover{text-decoration:underline;}
 
 /* ---- partnership cta (bottom banner) ---- */
 .partner-cta{
@@ -825,6 +810,93 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 :root[data-theme="light"] .naming-chip.good,
 :root[data-theme="light"] .naming-chip.soso,
 :root[data-theme="light"] .naming-chip.bad{color:var(--ink);}
+/* ---- 상단 탭이 8개로 늘어나 줄바꿈 허용 ---- */
+.app-tabs{flex-wrap:wrap;}
+@media (max-width:640px){
+  .top-bar{padding:10px 16px;}
+  .app-tab{padding:6px 12px;font-size:var(--fs-caption);gap:4px;}
+}
+
+/* ---- 추가 서비스 공용 (연인 찾기 · 꿈 해몽 · 나의 전생 · 길일 찾기) ---- */
+.ex-birth{display:contents;}
+.ex-hero-card{
+  background:linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--paper-raised)), var(--paper-raised) 65%);
+  border:1px solid var(--line-strong);border-radius:20px;box-shadow:var(--shadow);
+  padding:26px;text-align:center;
+}
+.ex-hero-card .ex-kicker{font-size:var(--fs-caption);font-weight:700;color:var(--accent);letter-spacing:0.04em;}
+.ex-hero-card .ex-big{font-size:clamp(22px,4.6vw,30px);font-weight:900;line-height:1.3;margin-top:8px;color:var(--ink);}
+.ex-hero-card .ex-sub{font-size:var(--fs-body);color:var(--ink-soft);margin:10px auto 0;max-width:560px;}
+.ex-score{font-size:clamp(40px,9vw,56px);font-weight:900;color:var(--accent);line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums;}
+.ex-score small{font-size:0.4em;color:var(--ink-soft);font-weight:700;margin-left:2px;}
+.ex-meter{height:10px;border-radius:5px;background:var(--paper-sunken);overflow:hidden;max-width:360px;margin:12px auto 0;}
+.ex-meter span{display:block;height:100%;border-radius:5px;background:var(--accent);}
+.ex-pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:14px;}
+.ex-pill{
+  font-size:var(--fs-tiny);font-weight:700;border-radius:999px;padding:4px 10px;
+  border:1px solid var(--line);background:var(--paper-sunken);color:var(--ink-soft);
+}
+.ex-pill.good{border-color:color-mix(in srgb, var(--wood) 55%, transparent);color:var(--ink);}
+.ex-pill.bad{border-color:color-mix(in srgb, var(--fire) 55%, transparent);color:var(--ink);}
+.ex-section-head{font-size:var(--fs-h2);font-weight:900;margin-top:44px;}
+.ex-list{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px;}
+.ex-row{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--paper-raised);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;box-shadow:var(--shadow);
+}
+.ex-row .ex-row-icon{font-size:26px;line-height:1;flex:none;width:34px;text-align:center;}
+.ex-row .ex-row-body{flex:1;min-width:0;}
+.ex-row h4{font-size:var(--fs-h4);font-weight:700;margin:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.ex-row p{margin:6px 0 0;font-size:var(--fs-body);color:var(--ink-soft);}
+.ex-grade{
+  font-size:var(--fs-tiny);font-weight:800;border-radius:999px;padding:2px 9px;
+  background:var(--paper-sunken);color:var(--ink-soft);border:1px solid var(--line);
+}
+.ex-grade.g3{background:var(--accent);color:var(--accent-ink);border-color:transparent;}
+.ex-grade.g2{border-color:var(--wood);color:var(--ink);}
+.ex-grade.g0{border-color:var(--fire);color:var(--ink);}
+.ex-note{
+  margin-top:16px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;
+  background:var(--paper-sunken);font-size:var(--fs-caption);color:var(--ink-soft);
+}
+.ex-chip-row{display:flex;gap:8px;flex-wrap:wrap;}
+.ex-chip{
+  font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:5px;
+  border:1px solid var(--line-strong);border-radius:999px;padding:6px 12px;
+  cursor:pointer;background:var(--paper);color:var(--ink);
+}
+.ex-chip:hover{border-color:var(--accent);}
+.ex-chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+.field textarea{
+  font:inherit;font-size:15px;padding:11px 12px;min-height:110px;resize:vertical;
+  border:1px solid var(--line-strong);border-radius:9px;background:var(--paper);color:var(--ink);
+}
+.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.ex-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:16px;}
+.ex-cal-head{font-size:var(--fs-tiny);font-weight:700;color:var(--ink-soft);text-align:center;padding-bottom:2px;}
+.ex-cal-cell{
+  border:1px solid var(--line);border-radius:10px;padding:6px 4px;text-align:center;
+  background:var(--paper-raised);min-height:52px;
+}
+.ex-cal-cell.blank{background:transparent;border-color:transparent;}
+.ex-cal-cell .cd{font-size:var(--fs-caption);font-weight:800;font-variant-numeric:tabular-nums;}
+.ex-cal-cell .cg{font-size:10.5px;color:var(--ink-soft);}
+.ex-cal-cell.g3{background:var(--accent);border-color:var(--accent);}
+.ex-cal-cell.g3 .cd,.ex-cal-cell.g3 .cg{color:var(--accent-ink);}
+.ex-cal-cell.g2{border-color:var(--wood);box-shadow:inset 0 0 0 1px var(--wood);}
+.ex-cal-cell.g0{opacity:0.5;}
+.ex-cal-cell.g0 .cd{text-decoration:line-through;}
+.ex-cal-cell.off{opacity:0.25;}
+.ex-cal-month{grid-column:1/-1;font-size:var(--fs-h4);font-weight:800;margin-top:10px;}
+.ex-legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:var(--fs-tiny);color:var(--ink-soft);}
+.ex-legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid var(--line);}
+.ex-empty{text-align:center;color:var(--ink-soft);font-size:var(--fs-body);padding:28px 10px;}
+@media (max-width:560px){
+  .ex-cal{gap:4px;}
+  .ex-cal-cell{padding:5px 2px;min-height:46px;}
+  .ex-cal-cell .cg{font-size:9.5px;}
+}
 </style>
 </head>
 
@@ -836,6 +908,10 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
     <button type="button" id="tabTarotBtn" class="app-tab" role="tab" aria-selected="false">🎴 <span id="tabTarotLabel">오늘의 타로</span></button>
     <button type="button" id="tabGwansangBtn" class="app-tab" role="tab" aria-selected="false">🪞 <span id="tabGwansangLabel">오늘의 관상</span></button>
     <button type="button" id="tabNamingBtn" class="app-tab" role="tab" aria-selected="false">✍️ <span id="tabNamingLabel">오늘의 작명</span></button>
+    <button type="button" id="tabLoverBtn" class="app-tab" role="tab" aria-selected="false">💘 <span data-i18n="tabLover">연인 찾기</span></button>
+    <button type="button" id="tabDreamBtn" class="app-tab" role="tab" aria-selected="false">🌙 <span data-i18n="tabDream">꿈 해몽</span></button>
+    <button type="button" id="tabPastBtn" class="app-tab" role="tab" aria-selected="false">⏳ <span data-i18n="tabPast">나의 전생</span></button>
+    <button type="button" id="tabGililBtn" class="app-tab" role="tab" aria-selected="false">📅 <span data-i18n="tabGilil">길일 찾기</span></button>
   </div>
   <div class="top-bar-controls">
     <div class="theme-toggle" role="group" aria-label="Theme">
@@ -869,8 +945,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
   <div id="personalPanel">
 
-  <div class="ad-slot" role="complementary" aria-label="광고 영역" id="txtAdSlot1">광고 영역 (Advertisement)</div>
-  <p class="ad-slot-cta" id="adCta1"></p>
 
   <section class="bday-spotlight">
     <div class="bday-spotlight-inner" id="bdaySpotlightInner"></div>
@@ -976,8 +1050,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
   <div id="compatPanel" hidden>
 
-  <div class="ad-slot" role="complementary" aria-label="광고 영역" id="txtAdSlot7">광고 영역 (Advertisement)</div>
-  <p class="ad-slot-cta" id="adCta7"></p>
 
   <form class="ledger" id="compatForm">
     <div class="ledger-head">
@@ -1078,8 +1150,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
 <div class="wrap">
 
-  <div class="ad-slot" role="complementary" aria-label="광고 영역" id="txtAdSlot3">광고 영역 (Advertisement)</div>
-  <p class="ad-slot-cta" id="adCta3"></p>
 
   <div class="tarot-draw-card" id="tarotDrawCard">
     <div class="ledger-head" style="justify-content:center;margin-bottom:18px;">
@@ -1119,7 +1189,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
     </div>
   </div>
 
-  <div class="ad-slot wide" role="complementary" aria-label="광고 영역" id="txtAdSlot4">광고 영역 (Advertisement)</div>
 
   <p class="tarot-deck-note" id="txtTarotDeckNote">정통 라이더-웨이트-스미스(Rider–Waite–Smith) 78장 덱(메이저 아르카나 22장 + 마이너 아르카나 56장)을 기반으로 하며, 카드 이미지는 저작권이 만료된 퍼블릭 도메인 원화(위키미디어 공용)를 사용합니다.</p>
 
@@ -1156,8 +1225,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
 <div class="wrap">
 
-  <div class="ad-slot" role="complementary" aria-label="광고 영역" id="txtAdSlot5">광고 영역 (Advertisement)</div>
-  <p class="ad-slot-cta" id="adCta5"></p>
 
   <div class="tarot-draw-card" id="gwansangCard">
     <div class="ledger-head" style="justify-content:center;margin-bottom:18px;">
@@ -1212,7 +1279,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
     </div>
   </div>
 
-  <div class="ad-slot wide" role="complementary" aria-label="광고 영역" id="txtAdSlot6">광고 영역 (Advertisement)</div>
 
   <p class="tarot-deck-note" id="txtGwansangFooterNote">AI 얼굴 인식은 이 브라우저 안에서만 동작하며, 촬영·업로드한 사진이나 분석 결과는 서버로 전송되거나 저장되지 않습니다.</p>
 
@@ -1246,8 +1312,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
 
 <div class="wrap">
 
-  <div class="ad-slot" role="complementary" aria-label="광고 영역" id="txtAdSlot8">광고 영역 (Advertisement)</div>
-  <p class="ad-slot-cta" id="adCta8"></p>
 
   <form class="ledger" id="namingForm">
     <div class="ledger-head">
@@ -1328,7 +1392,6 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
     <div class="celeb-card" id="namingCelebCard"></div>
   </section>
 
-  <div class="ad-slot wide" role="complementary" aria-label="광고 영역" id="txtAdSlot9">광고 영역 (Advertisement)</div>
 
   <p class="tarot-deck-note" id="txtNamingFooterNote">성씨·생년월일시와 추천 결과는 서버로 전송되지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
 
@@ -1356,6 +1419,263 @@ footer .visitor-counter b{font-weight:700;color:var(--accent);}
     </div>
   </section>
 
+</div>
+</div>
+
+<div id="loverApp" hidden>
+<div class="bg-wash">
+<header class="hero">
+  <div class="eyebrow" data-i18n="loverEyebrow">연인 찾기</div>
+  <h1 class="title" data-i18n="loverTitle">연인 찾기</h1>
+  <div class="title-date" data-ex-date></div>
+  <div class="naming-hook" data-i18n="loverHook">내 인연은 언제, 어디서 올까?</div>
+  <div class="hanja-strip">桃花 · 配偶星 · 日支 · 天干合</div>
+  <p class="lede" data-i18n="loverLede"></p>
+  <div class="disclaimer" data-i18n="loverDisclaimer"></div>
+</header>
+</div>
+<div class="wrap">
+  <form class="ledger" id="loverForm">
+    <div class="ledger-head">
+      <h2 data-i18n="loverFormHead">내 연애 사주 입력</h2>
+      <span class="han">緣分</span>
+    </div>
+    <div class="form-grid">
+      <div class="field span2">
+        <label for="loverName" data-i18n="lblName">이름 (선택)</label>
+        <input type="text" id="loverName" maxlength="20" data-i18n-ph="phName">
+      </div>
+      <div class="ex-birth" data-prefix="lover" data-gender="1"></div>
+    </div>
+    <div class="submit-row">
+      <button type="submit" class="primary" data-i18n="loverSubmit">내 인연 찾아보기</button>
+    </div>
+    <div class="saved-note">
+      ℹ️ <span data-i18n="savedNote"></span>
+      <a href="#" class="ex-clear" data-i18n="clearSaved">저장된 정보 지우기</a>
+    </div>
+  </form>
+
+  <section class="result" id="loverResult">
+    <div class="result-head">
+      <h2 data-i18n="loverResultHead">나의 연애 사주</h2>
+      <span class="tag" id="loverTag"></span>
+    </div>
+    <div id="loverHero"></div>
+    <div class="domains" id="loverCards"></div>
+    <h2 class="ex-section-head" data-i18n="loverMonthsHead">인연이 다가오는 달</h2>
+    <p class="lede-note" data-i18n="loverMonthsNote"></p>
+    <div class="ex-list" id="loverMonths"></div>
+    <h3 class="celeb-head" style="margin-top:44px;" data-i18n="loverCelebHead">나와 찰떡궁합인 일간의 유명인</h3>
+    <div class="celeb-card" id="loverCeleb"></div>
+    <div class="tarot-actions">
+      <button type="button" class="secondary ex-copy" data-target="loverResult">📋 <span data-i18n="copyBtn">결과 복사</span></button>
+    </div>
+  </section>
+
+  <p class="tarot-deck-note" data-i18n="localNote"></p>
+
+  <section class="ledger info-section">
+    <h2 data-i18n="loverGlossHead">연애 사주 용어 안내</h2>
+    <div class="glossary-term"><h3 data-i18n="loverG1H"></h3><p data-i18n="loverG1B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="loverG2H"></h3><p data-i18n="loverG2B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="loverG3H"></h3><p data-i18n="loverG3B"></p></div>
+  </section>
+</div>
+</div>
+
+<div id="dreamApp" hidden>
+<div class="bg-wash">
+<header class="hero">
+  <div class="eyebrow" data-i18n="dreamEyebrow">꿈 해몽</div>
+  <h1 class="title" data-i18n="dreamTitle">꿈 해몽</h1>
+  <div class="title-date" data-ex-date></div>
+  <div class="naming-hook" data-i18n="dreamHook">간밤의 꿈, 무슨 뜻일까?</div>
+  <div class="hanja-strip">解夢 · 吉夢 · 凶夢 · 胎夢</div>
+  <p class="lede" data-i18n="dreamLede"></p>
+  <div class="disclaimer" data-i18n="dreamDisclaimer"></div>
+</header>
+</div>
+<div class="wrap">
+  <form class="ledger" id="dreamForm">
+    <div class="ledger-head">
+      <h2 data-i18n="dreamFormHead">꿈 내용 입력</h2>
+      <span class="han">夢</span>
+    </div>
+    <div class="form-grid">
+      <div class="field span2">
+        <label for="dreamText" data-i18n="dreamLabelText">어떤 꿈을 꾸셨나요?</label>
+        <textarea id="dreamText" maxlength="600" data-i18n-ph="dreamPh"></textarea>
+      </div>
+      <div class="field span2">
+        <label data-i18n="dreamLabelChips">자주 나오는 꿈 소재 (눌러서 추가)</label>
+        <div class="ex-chip-row" id="dreamChips"></div>
+      </div>
+      <div class="field span2">
+        <label data-i18n="dreamLabelMood">꿈에서 깼을 때 기분</label>
+        <div class="radio-row" id="dreamMoodRow"></div>
+      </div>
+    </div>
+    <div class="submit-row">
+      <button type="submit" class="primary" data-i18n="dreamSubmit">꿈 풀어보기</button>
+    </div>
+  </form>
+
+  <section class="result" id="dreamResult" hidden>
+    <div class="result-head">
+      <h2 data-i18n="dreamResultHead">꿈 해몽 결과</h2>
+      <span class="tag" id="dreamTag"></span>
+    </div>
+    <div id="dreamHero"></div>
+    <h2 class="ex-section-head" data-i18n="dreamSymbolsHead">꿈 속 상징 풀이</h2>
+    <div class="ex-list" id="dreamSymbols"></div>
+    <div id="dreamAdvice"></div>
+    <div class="tarot-actions">
+      <button type="button" class="secondary ex-copy" data-target="dreamResult">📋 <span data-i18n="copyBtn">결과 복사</span></button>
+    </div>
+  </section>
+
+  <p class="tarot-deck-note" data-i18n="dreamFooterNote"></p>
+
+  <section class="ledger info-section">
+    <h2 data-i18n="dreamGlossHead">꿈 해몽이란?</h2>
+    <div class="glossary-term"><h3 data-i18n="dreamG1H"></h3><p data-i18n="dreamG1B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="dreamG2H"></h3><p data-i18n="dreamG2B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="dreamG3H"></h3><p data-i18n="dreamG3B"></p></div>
+  </section>
+</div>
+</div>
+
+<div id="pastApp" hidden>
+<div class="bg-wash">
+<header class="hero">
+  <div class="eyebrow" data-i18n="pastEyebrow">나의 전생</div>
+  <h1 class="title" data-i18n="pastTitle">나의 전생</h1>
+  <div class="title-date" data-ex-date></div>
+  <div class="naming-hook" data-i18n="pastHook">나는 전생에 누구였을까?</div>
+  <div class="hanja-strip">前生 · 業 · 因緣 · 輪廻</div>
+  <p class="lede" data-i18n="pastLede"></p>
+  <div class="disclaimer" data-i18n="pastDisclaimer"></div>
+</header>
+</div>
+<div class="wrap">
+  <form class="ledger" id="pastForm">
+    <div class="ledger-head">
+      <h2 data-i18n="pastFormHead">생년월일 입력</h2>
+      <span class="han">前生</span>
+    </div>
+    <div class="form-grid">
+      <div class="field span2">
+        <label for="pastName" data-i18n="lblName">이름 (선택)</label>
+        <input type="text" id="pastName" maxlength="20" data-i18n-ph="phName">
+      </div>
+      <div class="ex-birth" data-prefix="past"></div>
+    </div>
+    <div class="submit-row">
+      <button type="submit" class="primary" data-i18n="pastSubmit">내 전생 알아보기</button>
+    </div>
+    <div class="saved-note">
+      ℹ️ <span data-i18n="savedNote"></span>
+      <a href="#" class="ex-clear" data-i18n="clearSaved">저장된 정보 지우기</a>
+    </div>
+  </form>
+
+  <section class="result" id="pastResult">
+    <div class="result-head">
+      <h2 data-i18n="pastResultHead">나의 전생 이야기</h2>
+      <span class="tag" id="pastTag"></span>
+    </div>
+    <div id="pastHero"></div>
+    <div class="domains" id="pastCards"></div>
+    <div class="tarot-actions">
+      <button type="button" class="secondary ex-copy" data-target="pastResult">📋 <span data-i18n="copyBtn">결과 복사</span></button>
+    </div>
+  </section>
+
+  <p class="tarot-deck-note" data-i18n="localNote"></p>
+
+  <section class="ledger info-section">
+    <h2 data-i18n="pastGlossHead">전생 풀이는 어떻게 계산하나요?</h2>
+    <div class="glossary-term"><h3 data-i18n="pastG1H"></h3><p data-i18n="pastG1B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="pastG2H"></h3><p data-i18n="pastG2B"></p></div>
+  </section>
+</div>
+</div>
+
+<div id="gililApp" hidden>
+<div class="bg-wash">
+<header class="hero">
+  <div class="eyebrow" data-i18n="gililEyebrow">길일 찾기</div>
+  <h1 class="title" data-i18n="gililTitle">길일 찾기</h1>
+  <div class="title-date" data-ex-date></div>
+  <div class="naming-hook" data-i18n="gililHook">좋은 날 골라서 시작하자!</div>
+  <div class="hanja-strip">擇日 · 日辰 · 建除十二神 · 天乙貴人</div>
+  <p class="lede" data-i18n="gililLede"></p>
+  <div class="disclaimer" data-i18n="gililDisclaimer"></div>
+</header>
+</div>
+<div class="wrap">
+  <form class="ledger" id="gililForm">
+    <div class="ledger-head">
+      <h2 data-i18n="gililFormHead">길일 조건 입력</h2>
+      <span class="han">擇日</span>
+    </div>
+    <div class="form-grid">
+      <div class="field span2">
+        <label data-i18n="lblPurpose">어떤 일을 하시나요?</label>
+        <div class="radio-row" id="gililPurposeRow"></div>
+      </div>
+      <div class="ex-birth" data-prefix="gilil"></div>
+      <div class="field">
+        <label for="gililStart" data-i18n="lblStart">찾기 시작할 날짜</label>
+        <input type="date" id="gililStart" min="1900-01-01" max="2100-12-31">
+      </div>
+      <div class="field">
+        <label for="gililRange" data-i18n="lblRange">찾는 기간</label>
+        <select id="gililRange">
+          <option value="30" data-i18n="range30">30일</option>
+          <option value="60" data-i18n="range60" selected>60일</option>
+          <option value="90" data-i18n="range90">90일</option>
+        </select>
+      </div>
+      <div class="field span2">
+        <label class="hour-unknown"><input type="checkbox" id="gililWeekend"> <span data-i18n="lblWeekend">주말(토·일)만 추천받기</span></label>
+      </div>
+    </div>
+    <div class="submit-row">
+      <button type="submit" class="primary" data-i18n="gililSubmit">길일 찾기</button>
+    </div>
+    <div class="saved-note">
+      ℹ️ <span data-i18n="savedNote"></span>
+      <a href="#" class="ex-clear" data-i18n="clearSaved">저장된 정보 지우기</a>
+    </div>
+  </form>
+
+  <section class="result" id="gililResult">
+    <div class="result-head">
+      <h2 id="gililResultHead"></h2>
+      <span class="tag" id="gililTag"></span>
+    </div>
+    <div class="ex-list" id="gililTop"></div>
+    <h2 class="ex-section-head" data-i18n="gililCalHead">기간 전체 달력</h2>
+    <div class="ex-legend" id="gililLegend"></div>
+    <div class="ex-cal" id="gililCal"></div>
+    <h2 class="ex-section-head" data-i18n="gililAvoidHead">피하면 좋은 날</h2>
+    <div class="ex-list" id="gililAvoid"></div>
+    <div class="ex-note" data-i18n="gililSonNote"></div>
+    <div class="tarot-actions">
+      <button type="button" class="secondary ex-copy" data-target="gililResult">📋 <span data-i18n="copyBtn">결과 복사</span></button>
+    </div>
+  </section>
+
+  <p class="tarot-deck-note" data-i18n="localNote"></p>
+
+  <section class="ledger info-section">
+    <h2 data-i18n="gililGlossHead">택일(擇日)이란?</h2>
+    <div class="glossary-term"><h3 data-i18n="gililG1H"></h3><p data-i18n="gililG1B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="gililG2H"></h3><p data-i18n="gililG2B"></p></div>
+    <div class="glossary-term"><h3 data-i18n="gililG3H"></h3><p data-i18n="gililG3B"></p></div>
+  </section>
 </div>
 </div>
 
@@ -2358,8 +2678,6 @@ const STRINGS={
     txtSubtabCompat:'궁합편',
     txtLede:'태어난 날짜와 시간으로 사주 여덟 글자를 뽑아, 성격과 오행 균형, 직업·연애·재물·가족·친구·건강, 대운의 큰 흐름과 올해의 운세, 그리고 나와 같은 일간의 유명인까지 함께 풀어드립니다.',
     txtHeroDisclaimer:'양력 생년월일 기준으로 절기(24절기)를 계산해 연주·월주를 정합니다. 음력 입력과 진태양시 보정은 지원하지 않으며, 시간을 모르면 시주 없이 세 기둥만으로 풀이합니다. 결과는 전통 명리학의 해석 방식을 참고한 것으로, 재미와 자기 이해를 위한 참고 자료입니다.',
-    txtAdSlot1:'광고 영역 (Advertisement)',
-    adSlotCta:'이 자리에 광고를 원하시나요? <a href="contact.html">제휴 문의 →</a>',
     txtPartnerBadge:'PARTNERSHIP',
     txtPartnerHeadline:'사주·타로·관상을 한 곳에서 — 브랜드와 함께 성장하고 싶습니다',
     txtPartnerBody:'광고·배너 노출부터 콘텐츠·데이터 제휴, 브랜드 협업까지 편하게 제안해주세요. 내용을 검토한 뒤 빠르게 이메일로 답변드립니다.',
@@ -2779,8 +3097,6 @@ const STRINGS={
     txtSubtabCompat:'Compatibility',
     txtLede:'From your birth date and time, we cast the eight characters of your Saju and walk through personality, elemental balance, career, love, wealth, family, friends, health, the long arcs of your Daeun (10-year fortune cycles), this year, and famous people who share your day master.',
     txtHeroDisclaimer:'Year and month pillars are set using the 24 solar terms based on your solar (Gregorian) birth date. Lunar calendar input and true solar time correction are not supported; if the birth hour is unknown, the reading uses three pillars without an hour pillar. Results follow traditional Four Pillars (BaZi) interpretation and are provided for entertainment and self-reflection only.',
-    txtAdSlot1:'Advertisement',
-    adSlotCta:'Want to advertise here? <a href="contact.html">Partnership inquiries →</a>',
     txtPartnerBadge:'PARTNERSHIP',
     txtPartnerHeadline:'Saju, Tarot, and Face Reading in one place — let’s grow together with your brand',
     txtPartnerBody:'From ad placements to content, data partnerships, and brand collaborations — send us a proposal. We review every message and reply by email.',
@@ -3079,7 +3395,7 @@ function S(key){ return STRINGS[LANG][key]; }
 function applyStaticI18n(){
   const s=STRINGS[LANG];
   document.documentElement.lang=LANG;
-  ['txtEyebrow','txtTitle','txtHeroDisclaimer','txtAdSlot1','txtFormHead','txtLabelName',
+  ['txtEyebrow','txtTitle','txtHeroDisclaimer','txtFormHead','txtLabelName',
    'txtLabelDate','txtLabelTime','txtLabelTimezone','txtHourUnknown','txtLabelGender','txtGenderMale','txtGenderFemale',
    'txtSubmitBtn','txtSavedNote','txtDomainsHead','txtFortuneHead','txtFortuneNote','txtYearFortuneHead','txtYearFortuneNote',
    'txtCelebHead','txtFooterMain',
@@ -3121,9 +3437,6 @@ function applyStaticI18n(){
   updateTarotTitleDate();
   updateGwansangTitleDate();
   updateNamingTitleDate();
-  document.getElementById('txtAdSlot8').textContent=s.txtAdSlot1;
-  document.getElementById('txtAdSlot9').textContent=s.txtAdSlot1;
-  document.getElementById('adCta8').innerHTML=s.adSlotCta;
   document.getElementById('clearNamingSavedLink').textContent=s.txtClearSaved;
   renderNamingCultureRow();
   populateNamingSurnameSelect();
@@ -3131,15 +3444,8 @@ function applyStaticI18n(){
   document.getElementById('fNamingSurnameText').placeholder=(LANG==='en'?'e.g. Smith':'예: Smith');
   if(currentNaming) renderNamingResult();
   document.getElementById('txtGwansangLede').textContent=s.txtGwansangLede;
-  document.getElementById('txtAdSlot5').textContent=s.txtAdSlot1;
-  document.getElementById('txtAdSlot6').textContent=s.txtAdSlot1;
-  document.getElementById('adCta5').innerHTML=s.adSlotCta;
   document.getElementById('clearGwansangSavedLink').textContent=s.txtClearSaved;
   if(currentGwansang) renderGwansangResult(currentGwansang.categories,currentGwansang.photoDataUrl);
-  document.getElementById('txtAdSlot3').textContent=s.txtAdSlot1;
-  document.getElementById('txtAdSlot4').textContent=s.txtAdSlot1;
-  document.getElementById('adCta1').innerHTML=s.adSlotCta;
-  document.getElementById('adCta3').innerHTML=s.adSlotCta;
   document.getElementById('txtPartnerBadge').textContent=s.txtPartnerBadge;
   document.getElementById('txtPartnerHeadline').textContent=s.txtPartnerHeadline;
   document.getElementById('txtPartnerBody').textContent=s.txtPartnerBody;
@@ -3162,8 +3468,6 @@ function applyStaticI18n(){
   document.getElementById('txtFooterPrivacy').textContent=s.txtFooterPrivacy;
   document.getElementById('txtFooterContact').textContent=s.txtFooterContact;
   document.getElementById('fName').placeholder=(LANG==='en'?'e.g. Jane Doe':'예: 홍길동');
-  document.getElementById('txtAdSlot7').textContent=s.txtAdSlot1;
-  document.getElementById('adCta7').innerHTML=s.adSlotCta;
   document.getElementById('fNameA').placeholder=(LANG==='en'?'e.g. Jane Doe':'예: 홍길동');
   document.getElementById('fNameB').placeholder=(LANG==='en'?'e.g. John Smith':'예: 김철수');
   document.getElementById('txtCompatSavedNote').textContent=s.txtSavedNote;
@@ -3177,6 +3481,7 @@ function applyStaticI18n(){
   if(copyrightEl) copyrightEl.textContent='© '+new Date().getFullYear()+s.copyrightSuffix;
   renderVisitorCounter();
   populateTimezoneSelect();
+  exApplyI18n();
 }
 
 /* ================= 계산 상태 & 렌더링 ================= */
@@ -5713,29 +6018,23 @@ document.getElementById('themeDarkBtn').addEventListener('click',function(){ set
 document.getElementById('themeLightBtn').addEventListener('click',function(){ setTheme('light'); });
 
 /* ================= 상단 탭: 사주 / 타로 ================= */
+const APP_TABS={
+  saju:['sajuApp','tabSajuBtn'],tarot:['tarotApp','tabTarotBtn'],gwansang:['gwansangApp','tabGwansangBtn'],naming:['namingApp','tabNamingBtn'],
+  lover:['loverApp','tabLoverBtn'],dream:['dreamApp','tabDreamBtn'],past:['pastApp','tabPastBtn'],gilil:['gililApp','tabGililBtn']
+};
 function setActiveApp(app){
-  const isSaju=app==='saju';
-  const isTarot=app==='tarot';
-  const isGwansang=app==='gwansang';
-  const isNaming=app==='naming';
-  document.getElementById('sajuApp').hidden=!isSaju;
-  document.getElementById('tarotApp').hidden=!isTarot;
-  document.getElementById('gwansangApp').hidden=!isGwansang;
-  document.getElementById('namingApp').hidden=!isNaming;
-  document.getElementById('tabSajuBtn').classList.toggle('active',isSaju);
-  document.getElementById('tabTarotBtn').classList.toggle('active',isTarot);
-  document.getElementById('tabGwansangBtn').classList.toggle('active',isGwansang);
-  document.getElementById('tabNamingBtn').classList.toggle('active',isNaming);
-  document.getElementById('tabSajuBtn').setAttribute('aria-selected',String(isSaju));
-  document.getElementById('tabTarotBtn').setAttribute('aria-selected',String(isTarot));
-  document.getElementById('tabGwansangBtn').setAttribute('aria-selected',String(isGwansang));
-  document.getElementById('tabNamingBtn').setAttribute('aria-selected',String(isNaming));
-  if(!isGwansang) stopGwansangStream();
+  Object.keys(APP_TABS).forEach(function(k){
+    const on=k===app;
+    document.getElementById(APP_TABS[k][0]).hidden=!on;
+    const btn=document.getElementById(APP_TABS[k][1]);
+    btn.classList.toggle('active',on);
+    btn.setAttribute('aria-selected',String(on));
+  });
+  if(app!=='gwansang') stopGwansangStream();
 }
-document.getElementById('tabSajuBtn').addEventListener('click',function(){ setActiveApp('saju'); });
-document.getElementById('tabTarotBtn').addEventListener('click',function(){ setActiveApp('tarot'); });
-document.getElementById('tabGwansangBtn').addEventListener('click',function(){ setActiveApp('gwansang'); });
-document.getElementById('tabNamingBtn').addEventListener('click',function(){ setActiveApp('naming'); });
+Object.keys(APP_TABS).forEach(function(k){
+  document.getElementById(APP_TABS[k][1]).addEventListener('click',function(){ setActiveApp(k); });
+});
 
 /* ================= 오늘의 관상: 업로드/카메라 UI ================= */
 document.getElementById('gwansangUploadBtn').addEventListener('click',function(){
@@ -6825,6 +7124,973 @@ function updateNamingTitleDate(){
   if(dateEl) dateEl.textContent=todayDateLabel();
 }
 
+/* ================= 추가 서비스: 연인 찾기 · 꿈 해몽 · 나의 전생 · 길일 찾기 =================
+   네 탭 모두 기존 사주 계산(computeFourPillars)을 그대로 쓰고, 계산과 저장은
+   이 브라우저 안에서만 이뤄진다. 화면 문구는 data-i18n 속성과 EX_STR 사전으로
+   한국어/영어를 바꾼다. */
+function L(ko,en){ return LANG==='en'?en:ko; }
+function exEsc(str){
+  return String(str==null?'':str).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function exStemLabel(st){ return LANG==='en'?st.en+' ('+st.hj+')':st.h+'('+st.hj+')'; }
+function exGzLabel(p){ return LANG==='en'?p.stem.en+'-'+p.branch.en+' ('+p.stem.hj+p.branch.hj+')':p.stem.h+p.branch.h+'('+p.stem.hj+p.branch.hj+')'; }
+function exAnimal(b){ return LANG==='en'?b.animalEn:b.animal+'띠'; }
+function exElFullClose(el){ return LANG==='en'?EL_NAME_EN[el]:EL_NAME[el].replace('·','(')+')'; }
+function exJosa(word,a,b){ return namingJosa(word,a,b); }
+
+/* 지지 관계: 육합 (a+b)%12===1, 삼합은 a%4가 같은 세 글자, 충은 6칸 차이, 해 (a+b)%12===7 */
+function brHarmony(a,b){ return (a+b)%12===1; }
+function brTrine(a,b){ return a!==b&&a%4===b%4; }
+function brClash(a,b){ return Math.abs(a-b)===6; }
+function brHarm(a,b){ return (a+b)%12===7; }
+/* 도화(桃花): 申子辰→酉, 巳酉丑→午, 寅午戌→卯, 亥卯未→子 */
+function doHwaOf(bi){ return [9,6,3,0][bi%4]; }
+/* 천을귀인(天乙貴人): 일간별 귀인 지지 */
+const NOBLE_BRANCHES=[[1,7],[0,8],[11,9],[11,9],[1,7],[0,8],[1,7],[2,6],[5,3],[5,3]];
+function stemIdx(st){ return STEMS.indexOf(st); }
+function branchIdx(br){ return BRANCHES.indexOf(br); }
+function exWeakestEl(profile){
+  const c=elementCounts(profile);
+  return EL_ORDER.slice().sort(function(a,b){ return c[a]-c[b]; })[0];
+}
+function exStrongestEl(profile){
+  const c=elementCounts(profile);
+  return EL_ORDER.slice().sort(function(a,b){ return c[b]-c[a]; })[0];
+}
+const EX_EL_COLOR={wood:'var(--wood)',fire:'var(--fire)',earth:'var(--earth)',metal:'var(--metal)',water:'var(--water)'};
+
+/* ---------------- 문구 사전 ---------------- */
+const EX_STR={
+  ko:{
+    tabLover:'연인 찾기',tabDream:'꿈 해몽',tabPast:'나의 전생',tabGilil:'길일 찾기',
+    lblName:'이름 (선택)',phName:'예: 홍길동',lblDate:'생년월일 (양력)',lblTime:'태어난 시간',
+    lblHourUnknown:'태어난 시간을 몰라요 (시주 없이 세 기둥만으로 계산)',lblTz:'출생 국가·시간대 (기준시)',
+    lblGender:'성별',male:'남자',female:'여자',
+    savedNote:'입력하신 정보는 서버로 전송되지 않고 이 브라우저에만 저장되며, 다음 방문 때 자동으로 불러와요.',
+    clearSaved:'저장된 정보 지우기',copyBtn:'결과 복사',exampleTag:'예시 결과',myTag:'내 결과',
+    localNote:'생년월일시와 결과는 서버로 전송되지 않고 이 브라우저 안에서만 계산·저장됩니다.',
+    needDate:'생년월일을 입력해주세요.',
+
+    loverEyebrow:'연인 찾기',loverTitle:'연인 찾기',loverHook:'내 인연은 언제, 어디서 올까?',
+    loverLede:'사주에 담긴 배우자의 별(配偶星)과 배우자 자리(日支), 도화(桃花)의 기운을 읽어 나의 연애 매력, 나와 찰떡궁합인 사람의 모습, 잘 맞는 띠, 그리고 앞으로 12달 중 인연이 다가오는 달을 알려드립니다.',
+    loverDisclaimer:'전통 명리학에서 남성은 재성(財星), 여성은 관성(官星)을 배우자의 별로 봅니다. 이 해석 틀을 그대로 쓰기 때문에 성별을 함께 입력받으며, 결과는 재미와 자기 이해를 위한 참고 자료입니다.',
+    loverFormHead:'내 연애 사주 입력',loverSubmit:'내 인연 찾아보기',loverResultHead:'나의 연애 사주',
+    loverMonthsHead:'인연이 다가오는 달',
+    loverMonthsNote:'앞으로 12달의 월운(月運)이 내 배우자 자리·도화·배우자의 별과 어떻게 만나는지 계산해, 인연 운이 가장 강한 달 세 곳과 조심할 달 하나를 골랐습니다.',
+    loverCelebHead:'나와 찰떡궁합인 일간의 유명인',
+    loverGlossHead:'연애 사주 용어 안내',
+    loverG1H:'배우자의 별(配偶星)',loverG1B:'일간(나)을 기준으로 남성은 내가 다스리는 오행인 재성(財星)을, 여성은 나를 다스리는 오행인 관성(官星)을 배우자의 별로 봅니다. 사주에 이 별이 몇 개 있는지로 연애에 쏟는 에너지와 인연이 찾아오는 방식을 가늠합니다.',
+    loverG2H:'도화(桃花)',loverG2B:'복숭아꽃처럼 사람을 끄는 매력을 뜻합니다. 태어난 해·날의 지지가 속한 삼합(三合)에 따라 子·午·卯·酉 중 한 글자가 도화가 되며, 사주나 그 달의 운에 이 글자가 있으면 이성의 눈에 잘 띈다고 봅니다.',
+    loverG3H:'천간합(天干合)과 육합(六合)',loverG3B:'甲己·乙庚·丙辛·丁壬·戊癸처럼 서로 끌어당겨 하나가 되는 천간의 짝을 천간합이라 하고, 子丑·寅亥처럼 짝을 이루는 지지를 육합이라 합니다. 일간끼리 천간합이면 처음 만나도 묘하게 편한 사이로 봅니다.',
+
+    dreamEyebrow:'꿈 해몽',dreamTitle:'꿈 해몽',dreamHook:'간밤의 꿈, 무슨 뜻일까?',
+    dreamLede:'꿈에 나온 장면을 편하게 적거나 아래 소재를 눌러주세요. 전통 해몽에서 자주 쓰는 상징 사전과 비교해 길몽·흉몽·태몽·재물몽을 가려내고, 깼을 때의 기분까지 함께 풀어드립니다.',
+    dreamDisclaimer:'한국 전통 해몽과 꿈 상징 해석을 참고한 오락용 콘텐츠입니다. 무서운 꿈이 반복되거나 잠을 이루기 어렵다면 꿈 풀이보다 충분한 휴식과 전문가 상담을 먼저 권해드립니다.',
+    dreamFormHead:'꿈 내용 입력',dreamLabelText:'어떤 꿈을 꾸셨나요?',
+    dreamPh:'예: 커다란 돼지가 집 안으로 들어오고, 맑은 물이 넘쳐흘렀어요.',
+    dreamLabelChips:'자주 나오는 꿈 소재 (눌러서 추가)',dreamLabelMood:'꿈에서 깼을 때 기분',
+    dreamSubmit:'꿈 풀어보기',dreamResultHead:'꿈 해몽 결과',dreamSymbolsHead:'꿈 속 상징 풀이',
+    dreamFooterNote:'적어주신 꿈 내용은 저장되거나 서버로 전송되지 않고, 이 브라우저 안에서만 풀이됩니다.',
+    dreamNeedText:'꿈 내용을 적거나 소재를 하나 이상 골라주세요.',
+    dreamGlossHead:'꿈 해몽이란?',
+    dreamG1H:'길몽과 흉몽',dreamG1B:'전통 해몽에서는 돼지·용·불·맑은 물처럼 재물과 번성을 뜻하는 꿈을 길몽, 이가 빠지거나 신발을 잃는 꿈처럼 상실을 뜻하는 꿈을 흉몽으로 봅니다. 다만 죽음이나 피처럼 겉보기에 무서운 꿈이 오히려 새 출발과 재물을 뜻하는 반대 해석도 많습니다.',
+    dreamG2H:'태몽(胎夢)',dreamG2B:'아이를 가질 무렵 본인이나 가족이 꾸는 꿈으로, 용·호랑이·과일·보석처럼 크고 생기 있는 대상이 품에 들어오는 장면이 대표적입니다.',
+    dreamG3H:'심리학으로 본 꿈',dreamG3B:'쫓기거나 떨어지거나 시험을 보는 꿈은 실제 생활의 긴장과 부담이 잠 속에서 정리되는 과정으로 보기도 합니다. 깼을 때의 기분은 그 꿈이 마음에 남긴 메시지를 읽는 좋은 단서가 됩니다.',
+
+    pastEyebrow:'나의 전생',pastTitle:'나의 전생',pastHook:'나는 전생에 누구였을까?',
+    pastLede:'태어난 날의 간지(干支)와 사주 오행을 바탕으로, 전생에 살았던 시대와 장소, 그때의 직업과 성격, 이번 생으로 가져온 재능과 풀어야 할 숙제, 그리고 다시 만날 인연까지 한 편의 이야기로 풀어드립니다.',
+    pastDisclaimer:'전생 풀이는 사주의 간지와 오행을 이야기로 엮은 순수한 재미용 콘텐츠이며, 실제 역사적 사실이나 종교적 주장과는 관계가 없습니다.',
+    pastFormHead:'생년월일 입력',pastSubmit:'내 전생 알아보기',pastResultHead:'나의 전생 이야기',
+    pastGlossHead:'전생 풀이는 어떻게 계산하나요?',
+    pastG1H:'시대와 직업은 어떻게 정해지나요?',pastG1B:'태어난 해의 지지와 태어난 날의 천간·월지를 조합해 열두 개의 시대 중 하나를 고르고, 일간(나를 뜻하는 글자)의 오행과 음양으로 전생의 직업을 정합니다. 같은 생년월일이면 언제 보아도 같은 전생이 나옵니다.',
+    pastG2H:'재능과 숙제',pastG2B:'사주에서 가장 많은 오행은 전생에서 충분히 갈고닦아 이번 생에 가져온 재능으로, 가장 적은 오행은 이번 생에 새로 채워야 할 숙제로 풀이합니다.',
+
+    gililEyebrow:'길일 찾기',gililTitle:'길일 찾기',gililHook:'좋은 날 골라서 시작하자!',
+    gililLede:'이사·결혼·개업·계약·여행·고백·시험 등 중요한 일을 앞두고 있다면, 매일의 일진(日辰)과 건제십이신(建除十二神), 천을귀인, 그리고 내 사주와의 합·충을 함께 따져 나에게 맞는 좋은 날을 골라드립니다.',
+    gililDisclaimer:'택일은 전통 역법의 일진과 건제십이신, 내 사주 일간·일지와의 관계를 점수로 계산한 참고 자료입니다. 실제 일정은 상황과 여건을 우선해 정해주세요.',
+    gililFormHead:'길일 조건 입력',lblPurpose:'어떤 일을 하시나요?',lblStart:'찾기 시작할 날짜',lblRange:'찾는 기간',
+    range30:'30일',range60:'60일',range90:'90일',lblWeekend:'주말(토·일)만 추천받기',gililSubmit:'길일 찾기',
+    gililCalHead:'기간 전체 달력',gililAvoidHead:'피하면 좋은 날',
+    gililSonNote:'참고: 이사할 때 많이 찾는 \'손 없는 날\'(음력 9·10·19·20·29·30일)은 음력 날짜 기준이라 이 계산에는 포함하지 않았습니다. 이사 날짜는 음력 달력으로 한 번 더 확인해보세요.',
+    gililGlossHead:'택일(擇日)이란?',
+    gililG1H:'일진(日辰)',gililG1B:'60갑자로 매일 하루씩 돌아가는 그날의 간지입니다. 그날의 천간이 내 일간과 어떤 십신 관계인지, 그날의 지지가 내 일지와 합(合)인지 충(沖)인지로 나와의 궁합을 봅니다.',
+    gililG2H:'건제십이신(建除十二神)',gililG2B:'그달의 지지(월건)와 그날의 지지 사이의 거리로 정해지는 열두 신으로, 건·제·만·평·정·집·파·위·성·수·개·폐가 차례로 돌아갑니다. 성(成)·개(開)·정(定)일은 일을 시작하기 좋은 날, 파(破)·폐(閉)일은 피하는 날로 봅니다.',
+    gililG3H:'천을귀인(天乙貴人)',gililG3B:'일간마다 정해진 두 지지로, 그날의 지지가 귀인에 해당하면 뜻밖의 도움과 귀한 인연이 따른다고 봅니다.'
+  },
+  en:{
+    tabLover:'Find Love',tabDream:'Dream Reading',tabPast:'Past Life',tabGilil:'Lucky Days',
+    lblName:'Name (optional)',phName:'e.g. Jane Doe',lblDate:'Date of birth (solar)',lblTime:'Time of birth',
+    lblHourUnknown:"I don't know my birth time (use three pillars only)",lblTz:'Birth country / time zone',
+    lblGender:'Gender',male:'Male',female:'Female',
+    savedNote:'What you enter is never sent to a server. It is stored only in this browser and loaded again on your next visit.',
+    clearSaved:'Clear saved info',copyBtn:'Copy result',exampleTag:'Example',myTag:'Your result',
+    localNote:'Your birth details and results are calculated and stored only inside this browser and are never sent to a server.',
+    needDate:'Please enter your date of birth.',
+
+    loverEyebrow:'Find Love',loverTitle:'Find Love',loverHook:'When and where will I meet the one?',
+    loverLede:'We read your spouse star, your spouse palace (day branch) and your peach-blossom energy to show your romantic charm, the kind of person you click with, the zodiac signs that suit you, and the months in the next year when love is most likely to arrive.',
+    loverDisclaimer:'Traditional Saju treats the Wealth element as the spouse star for men and the Officer element for women. We follow that framework, which is why gender is asked. Results are for fun and self-reflection.',
+    loverFormHead:'Your love chart',loverSubmit:'Find my match',loverResultHead:'Your love chart',
+    loverMonthsHead:'Months when love draws near',
+    loverMonthsNote:'We compared the monthly pillar of each of the next 12 months with your spouse palace, peach blossom and spouse star, and picked the three strongest months plus one to handle with care.',
+    loverCelebHead:'A celebrity with your ideal day stem',
+    loverGlossHead:'Love chart glossary',
+    loverG1H:'Spouse star (配偶星)',loverG1B:'Counted from your day stem: for men it is the element you control (Wealth), for women the element that controls you (Officer). How many of these appear in your chart hints at how much energy you put into love and how partners tend to arrive.',
+    loverG2H:'Peach blossom (桃花)',loverG2B:'An energy of magnetic charm. Depending on the three-harmony group of your year and day branches, one of Rat, Horse, Rabbit or Rooster becomes your peach blossom; when it appears in your chart or in a month, you stand out to others.',
+    loverG3H:'Stem and branch harmonies',loverG3B:'Pairs of stems such as 甲-己 or 丙-辛 pull toward each other and merge, and pairs of branches such as Rat-Ox form six harmonies. Two people whose day stems combine tend to feel at ease with each other from the start.',
+
+    dreamEyebrow:'Dream Reading',dreamTitle:'Dream Reading',dreamHook:'What did last night\'s dream mean?',
+    dreamLede:'Describe your dream in your own words or tap the symbols below. We compare it with a dictionary of symbols from traditional Korean dream reading, sort it into lucky, unlucky, conception or wealth dreams, and read the mood you woke up with too.',
+    dreamDisclaimer:'Based on traditional Korean dream interpretation and common dream symbolism, for entertainment only. If frightening dreams keep coming back or you struggle to sleep, rest and professional advice come first.',
+    dreamFormHead:'Your dream',dreamLabelText:'What did you dream about?',
+    dreamPh:'e.g. A huge pig walked into my house and clear water was overflowing.',
+    dreamLabelChips:'Common dream symbols (tap to add)',dreamLabelMood:'How did you feel when you woke up?',
+    dreamSubmit:'Read my dream',dreamResultHead:'Your dream reading',dreamSymbolsHead:'Symbols in your dream',
+    dreamFooterNote:'What you write is not saved or sent to a server; it is read only inside this browser.',
+    dreamNeedText:'Describe your dream or pick at least one symbol.',
+    dreamGlossHead:'What is dream reading?',
+    dreamG1H:'Lucky and unlucky dreams',dreamG1B:'Traditional Korean dream reading treats dreams of pigs, dragons, fire or clear water as lucky signs of wealth and growth, and dreams of losing teeth or shoes as signs of loss. Many frightening-looking dreams, such as death or blood, are read the opposite way: as fresh starts and incoming wealth.',
+    dreamG2H:'Conception dreams (胎夢)',dreamG2B:'Dreams that a parent or relative has around the time a child is conceived. Large, lively things such as dragons, tigers, fruit or jewels coming into your arms are classic examples.',
+    dreamG3H:'Dreams in psychology',dreamG3B:'Being chased, falling or sitting an exam are often seen as the mind processing real-life tension during sleep. The feeling you wake up with is a useful clue to what the dream is telling you.',
+
+    pastEyebrow:'Past Life',pastTitle:'Past Life',pastHook:'Who was I in a past life?',
+    pastLede:'Using the stem and branch of your birth day and the five elements of your Saju, we tell the story of the era and place you lived in, your work and character back then, the talent you carried into this life, the lesson left to learn, and the bond you are meant to meet again.',
+    pastDisclaimer:'This past-life reading weaves your Saju stems, branches and elements into a story purely for fun. It makes no historical or religious claim.',
+    pastFormHead:'Your date of birth',pastSubmit:'Reveal my past life',pastResultHead:'Your past-life story',
+    pastGlossHead:'How is the past life worked out?',
+    pastG1H:'How are the era and role chosen?',pastG1B:'The branch of your birth year is combined with the stem of your birth day and your month branch to choose one of twelve eras, and the element and yin-yang of your day stem decide your past-life role. The same birth date always gives the same past life.',
+    pastG2H:'Talent and lesson',pastG2B:'The element that appears most in your chart is read as a talent you polished in a past life and brought with you; the element that appears least is the lesson this life asks you to fill in.',
+
+    gililEyebrow:'Lucky Days',gililTitle:'Lucky Days',gililHook:'Pick a good day to begin!',
+    gililLede:'Moving, marrying, opening a business, signing a contract, travelling, confessing your feelings or sitting an exam? We weigh each day\'s pillar, the twelve day officers (建除十二神), your nobleman days and the harmony or clash with your own chart to find the days that suit you.',
+    gililDisclaimer:'Day selection here is a scored reference based on the traditional calendar\'s daily pillars, the twelve day officers and how each day relates to your day stem and branch. Please let real-life circumstances come first.',
+    gililFormHead:'What are you planning?',lblPurpose:'What is the occasion?',lblStart:'Start searching from',lblRange:'Search period',
+    range30:'30 days',range60:'60 days',range90:'90 days',lblWeekend:'Weekends (Sat–Sun) only',gililSubmit:'Find lucky days',
+    gililCalHead:'Calendar for the whole period',gililAvoidHead:'Days best avoided',
+    gililSonNote:'Note: the Korean "son-eomneun nal" moving days (lunar 9th, 10th, 19th, 20th, 29th, 30th) depend on the lunar calendar and are not included here. Check a lunar calendar once more for moving dates.',
+    gililGlossHead:'What is day selection (擇日)?',
+    gililG1H:'Daily pillar (日辰)',gililG1B:'The stem-branch pair that rotates through the 60-day cycle, one per day. How the day\'s stem relates to your day stem, and whether the day\'s branch harmonises or clashes with your day branch, shows how well the day suits you.',
+    gililG2H:'Twelve day officers (建除十二神)',gililG2B:'Twelve spirits set by the distance between the month branch and the day branch, cycling through Establish, Remove, Full, Balance, Settle, Hold, Break, Danger, Success, Receive, Open and Close. Success, Open and Settle days are good for beginnings; Break and Close days are avoided.',
+    gililG3H:'Nobleman days (天乙貴人)',gililG3B:'Each day stem has two noble branches. When a day falls on one of them, unexpected help and valuable connections are said to follow.'
+  }
+};
+function XS(key){ return EX_STR[LANG][key]; }
+
+/* ---------------- 공용: 생년월일 입력칸 ---------------- */
+function exBirthFieldsHtml(p,withGender){
+  return '<div class="field"><label for="'+p+'Date" data-i18n="lblDate"></label><input type="date" id="'+p+'Date" required min="1900-01-01" max="2100-12-31"></div>'+
+    '<div class="field"><label for="'+p+'Time" data-i18n="lblTime"></label><input type="time" id="'+p+'Time"></div>'+
+    '<div class="field span2"><label class="hour-unknown"><input type="checkbox" id="'+p+'HourUnknown"> <span data-i18n="lblHourUnknown"></span></label></div>'+
+    '<div class="field span2"><label for="'+p+'Tz" data-i18n="lblTz"></label><select id="'+p+'Tz" class="tz-select"></select></div>'+
+    (withGender?'<div class="field span2"><label data-i18n="lblGender"></label><div class="radio-row">'+
+      '<label class="radio-chip"><input type="radio" name="'+p+'Gender" value="male" checked> <span data-i18n="male"></span></label>'+
+      '<label class="radio-chip"><input type="radio" name="'+p+'Gender" value="female"> <span data-i18n="female"></span></label>'+
+    '</div></div>':'');
+}
+function exBuildBirthFields(){
+  document.querySelectorAll('.ex-birth').forEach(function(box){
+    const p=box.getAttribute('data-prefix');
+    box.innerHTML=exBirthFieldsHtml(p,box.getAttribute('data-gender')==='1');
+    document.getElementById(p+'HourUnknown').addEventListener('change',function(){
+      document.getElementById(p+'Time').disabled=this.checked;
+    });
+  });
+}
+function exReadBirth(p){
+  const g=document.querySelector('input[name="'+p+'Gender"]:checked');
+  const tz=parseFloat(document.getElementById(p+'Tz').value);
+  return{
+    dateVal:document.getElementById(p+'Date').value,
+    timeVal:document.getElementById(p+'Time').value,
+    hourUnknown:document.getElementById(p+'HourUnknown').checked,
+    tzOffset:isNaN(tz)?DEFAULT_TZ_OFFSET:tz,
+    gender:g?g.value:'male'
+  };
+}
+function exFillBirth(p,b){
+  document.getElementById(p+'Date').value=b.dateVal||'';
+  document.getElementById(p+'Time').value=b.timeVal||'';
+  document.getElementById(p+'HourUnknown').checked=!!b.hourUnknown;
+  document.getElementById(p+'Time').disabled=!!b.hourUnknown;
+  const tz=(b.tzOffset===undefined||b.tzOffset===null)?DEFAULT_TZ_OFFSET:b.tzOffset;
+  const sel=document.getElementById(p+'Tz');
+  sel.value=String(tz);
+  if(sel.selectedIndex<0) sel.value=String(DEFAULT_TZ_OFFSET);
+  const g=document.querySelector('input[name="'+p+'Gender"][value="'+(b.gender==='female'?'female':'male')+'"]');
+  if(g) g.checked=true;
+}
+function exProfileOf(b){
+  const[y,m,d]=b.dateVal.split('-').map(Number);
+  const noHour=b.hourUnknown||!b.timeVal;
+  let hh=0,mm=0;
+  if(!noHour){ const[a,c]=b.timeVal.split(':').map(Number); hh=a; mm=c; }
+  return computeFourPillars(y,m,d,hh,mm,noHour,b.tzOffset);
+}
+
+/* ---------------- 공용: 저장 ---------------- */
+const EX_INPUT_KEY='extraLastInput';
+function exLoad(){
+  try{ const raw=localStorage.getItem(EX_INPUT_KEY); return raw?JSON.parse(raw):null; }catch(error){ return null; }
+}
+function exSave(patch){
+  const cur=exLoad()||{};
+  Object.keys(patch).forEach(function(k){ cur[k]=patch[k]; });
+  try{ localStorage.setItem(EX_INPUT_KEY,JSON.stringify(cur)); }catch(error){ /* 무시 */ }
+}
+const EX_EXAMPLE_BIRTH={dateVal:'1990-05-15',timeVal:'14:30',hourUnknown:false,tzOffset:DEFAULT_TZ_OFFSET,gender:'male'};
+function exClearSaved(){
+  try{ localStorage.removeItem(EX_INPUT_KEY); }catch(error){ /* 무시 */ }
+  ['lover','past','gilil'].forEach(function(p){ exFillBirth(p,EX_EXAMPLE_BIRTH); });
+  document.getElementById('loverName').value='';
+  document.getElementById('pastName').value='';
+  runLover(true); runPast(true); runGilil(true);
+  showToast(STRINGS[LANG].toastCleared);
+}
+
+/* ---------------- 공용: 결과 복사 ---------------- */
+async function exCopy(targetId){
+  const el=document.getElementById(targetId);
+  if(!el) return;
+  const text=el.innerText.replace(/\n{3,}/g,'\n\n').trim()+'\n\n'+location.origin+location.pathname;
+  try{
+    await navigator.clipboard.writeText(text);
+    showToast(STRINGS[LANG].toastCopied);
+  }catch(error){
+    showToast(STRINGS[LANG].toastCopyFail);
+  }
+}
+
+function exCard(icon,title,body){
+  return '<div class="domain-card"><div class="dhan">'+icon+'</div><h4>'+title+'</h4><p>'+body+'</p></div>';
+}
+function exRow(icon,title,body,extraHead){
+  return '<div class="ex-row"><div class="ex-row-icon">'+icon+'</div><div class="ex-row-body"><h4>'+title+(extraHead||'')+'</h4>'+(body?'<p>'+body+'</p>':'')+'</div></div>';
+}
+
+/* =====================================================================
+   1) 연인 찾기
+   ===================================================================== */
+const STEM_LOVE_TYPE={
+  '갑':['곧고 듬직한 큰 나무 같은 리더형. 약속을 지키고 앞에서 이끌어주는 사람','A steady, tall-tree leader type who keeps promises and leads the way'],
+  '을':['부드럽고 다정한 덩굴꽃 같은 사람. 섬세하게 마음을 챙기고 끈기 있게 곁에 머무는 타입','A gentle, flowering-vine type who notices your feelings and stays patiently by your side'],
+  '병':['한여름 태양처럼 밝고 화끈한 사람. 표현이 솔직하고 함께 있으면 분위기가 살아나는 타입','A bright, warm midsummer-sun type who says what they feel and lights up every room'],
+  '정':['촛불처럼 따뜻하고 속 깊은 사람. 조용히 챙겨주고 한 사람에게 오래 마음을 쓰는 타입','A candle-warm, deep-hearted type who cares quietly and stays devoted for a long time'],
+  '무':['큰 산처럼 믿음직한 사람. 말보다 행동으로 보여주고 쉽게 흔들리지 않는 타입','A mountain-solid type who shows love through actions rather than words and rarely wavers'],
+  '기':['너른 들판처럼 포근한 사람. 살림과 현실 감각이 좋고 상대를 편안하게 품어주는 타입','A soft, open-field type with practical sense who makes a partner feel at home'],
+  '경':['단단한 원석 같은 의리파. 한번 내 사람이면 끝까지 지키는 결단력 있는 타입','A raw-ore loyalist with strong resolve who protects their person to the end'],
+  '신':['반짝이는 보석처럼 세련된 사람. 안목과 감각이 뛰어나고 디테일을 챙기는 타입','A polished-jewel type with refined taste who never misses the details'],
+  '임':['넓은 바다처럼 포용력 있는 사람. 자유롭고 시야가 넓어 함께 새로운 세계를 보여주는 타입','An open-sea type, broad-minded and free, who shows you new worlds'],
+  '계':['이슬비처럼 섬세하고 지혜로운 사람. 공감 능력이 뛰어나고 말없이 마음을 읽는 타입','A misty-rain type, wise and sensitive, who reads your heart without a word']
+};
+const PALACE_TEXT={
+  wood:['배우자 자리에 목(木)이 앉아 있어, 성장 욕구가 크고 함께 배우며 커가는 사람에게 끌립니다. 서로의 꿈을 응원해주는 관계일 때 오래 갑니다.','Wood sits in your spouse palace: you are drawn to someone who grows and learns with you. The bond lasts when you cheer on each other\'s dreams.'],
+  fire:['배우자 자리에 화(火)가 앉아 있어, 표현이 분명하고 열정적인 사람에게 끌립니다. 설렘이 중요한 만큼 작은 이벤트와 칭찬이 관계를 살립니다.','Fire sits in your spouse palace: you are drawn to expressive, passionate people. Excitement matters, so small surprises and praise keep love alive.'],
+  earth:['배우자 자리에 토(土)가 앉아 있어, 믿음직하고 생활력 있는 사람에게 끌립니다. 화려함보다 꾸준함과 신뢰가 관계의 중심이 됩니다.','Earth sits in your spouse palace: you are drawn to dependable, grounded people. Consistency and trust matter more than glamour.'],
+  metal:['배우자 자리에 금(金)이 앉아 있어, 기준이 분명하고 자기 관리가 철저한 사람에게 끌립니다. 서로의 원칙을 존중할 때 단단한 사이가 됩니다.','Metal sits in your spouse palace: you are drawn to people with clear standards and self-discipline. Respecting each other\'s principles makes the bond strong.'],
+  water:['배우자 자리에 수(水)가 앉아 있어, 대화가 잘 통하고 깊이 있는 사람에게 끌립니다. 밤새 이야기할 수 있는 사이가 가장 오래갑니다.','Water sits in your spouse palace: you are drawn to deep thinkers you can really talk to. The bond that lasts is the one where you can talk all night.']
+};
+const SPOUSE_STAR_TEXT={
+  none:['사주에 배우자의 별이 겉으로 드러나 있지 않아, 연애를 서두르기보다 내 생활과 일에 집중하다가 자연스럽게 인연을 만나는 타입입니다. 운에서 배우자의 별이 들어오는 시기(아래 "인연이 다가오는 달")를 놓치지 않는 것이 포인트예요.','Your spouse star does not show on the surface of your chart, so love tends to arrive naturally while you focus on your own life and work. The key is not to miss the periods when the star arrives through luck (see the months below).'],
+  some:['사주에 배우자의 별이 알맞게 자리하고 있어, 연애와 내 생활의 균형을 잘 잡는 편입니다. 소개나 모임처럼 자연스러운 자리에서 좋은 인연을 만날 확률이 높아요.','Your spouse star sits in good measure, so you balance love and your own life well. Good matches are likely to come through introductions and gatherings.'],
+  many:['사주에 배우자의 별이 많아, 이성에게 관심을 많이 받고 인연이 자주 찾아오는 편입니다. 선택지가 많은 만큼 한 사람을 깊이 알아가는 시간을 충분히 갖는 것이 좋은 인연을 지키는 비결이에요.','Your chart holds many spouse stars, so you draw a lot of attention and meet people often. With so many options, taking time to truly know one person is the secret to keeping a good match.']
+};
+const MEET_PLACE={
+  wood:['서점·도서관, 스터디나 강좌, 공원 산책길, 꽃과 식물이 있는 공간','bookshops and libraries, study groups or classes, park trails, places with flowers and plants'],
+  fire:['공연·전시·축제, 파티나 네트워킹 자리, SNS와 온라인 커뮤니티, 분위기 좋은 카페','concerts, exhibitions and festivals, parties and networking events, social media, cosy cafés'],
+  earth:['지인 소개, 동창·동호회 모임, 고향이나 가족 행사, 맛집과 요리 클래스','introductions from friends, reunions and clubs, hometown or family events, restaurants and cooking classes'],
+  metal:['직장과 업무 미팅, 운동·헬스·러닝 크루, 전문 세미나, 정돈된 라운지나 바','work and business meetings, gyms and running clubs, professional seminars, sleek lounges and bars'],
+  water:['여행지와 바닷가, 밤 산책, 온라인 대화와 메신저, 음악·영화를 함께 즐기는 자리','trips and seaside spots, night walks, online chats and messaging, music or film nights']
+};
+const LUCKY_COLOR={
+  wood:['초록·민트','green and mint'],fire:['빨강·코랄','red and coral'],earth:['베이지·머스터드','beige and mustard'],
+  metal:['화이트·실버','white and silver'],water:['네이비·블랙','navy and black']
+};
+
+let currentLover=null;
+function loverAnalyze(profile,gender){
+  const me=profile.day.stem;
+  const meI=stemIdx(me);
+  const dayB=branchIdx(profile.day.branch);
+  const yearB=branchIdx(profile.year.branch);
+  const counts=elementCounts(profile);
+  const spouseEl=gender==='female'?Object.keys(CONTROLS).find(function(k){ return CONTROLS[k]===me.el; }):CONTROLS[me.el];
+  const spouseN=counts[spouseEl];
+  const level=spouseN===0?'none':(spouseN>=3?'many':'some');
+  const myBranches=[profile.year.branch,profile.month.branch,profile.day.branch].concat(profile.hour?[profile.hour.branch]:[]).map(branchIdx);
+  const peachSet=[doHwaOf(dayB),doHwaOf(yearB)];
+  const peachN=myBranches.filter(function(b){ return peachSet.indexOf(b)>=0; }).length;
+  const charm=Math.max(42,Math.min(98,58+peachN*14+(spouseN>0?8:0)+(level==='many'?4:0)+(brHarmony(dayB,branchIdx(profile.month.branch))?6:0)+(Math.abs(hashSeed(profile.day.stem.h+profile.day.branch.h+profile.year.branch.h))%9)));
+  const matchStem=STEMS[(meI+5)%10];
+  const ys=yongshinInfo(profile).yongshin;
+  const goodAnimals=[];
+  for(let b=0;b<12;b++){ if(brHarmony(yearB,b)||brTrine(yearB,b)) goodAnimals.push(b); }
+  const badAnimal=(yearB+6)%12;
+
+  const now=new Date();
+  const months=[];
+  for(let i=0;i<12;i++){
+    const dt=new Date(now.getFullYear(),now.getMonth()+i,15);
+    const y=dt.getFullYear(), m=dt.getMonth()+1;
+    const mp=computeFourPillars(y,m,15,12,0,true).month;
+    const mb=branchIdx(mp.branch);
+    let score=0; const why=[];
+    if(brHarmony(mb,dayB)){ score+=3; why.push(['harmony',1]); }
+    if(brTrine(mb,dayB)){ score+=2; why.push(['trine',1]); }
+    if(peachSet.indexOf(mb)>=0){ score+=3; why.push(['peach',1]); }
+    if(mp.stem.el===spouseEl){ score+=2; why.push(['spouseStem',1]); }
+    else if(mp.branch.el===spouseEl){ score+=1; why.push(['spouseBranch',1]); }
+    if(NOBLE_BRANCHES[meI].indexOf(mb)>=0){ score+=1; why.push(['noble',1]); }
+    if(brClash(mb,dayB)){ score-=3; why.push(['clash',-1]); }
+    if(brHarm(mb,dayB)){ score-=1; why.push(['harm',-1]); }
+    months.push({y,m,pillar:mp,score,why,order:i});
+  }
+  const ranked=months.slice().sort(function(a,b){ return b.score-a.score||a.order-b.order; });
+  const best=ranked.slice(0,3);
+  const worst=months.slice().sort(function(a,b){ return a.score-b.score||a.order-b.order; })[0];
+  return{profile,gender,spouseEl,spouseN,level,peachN,peachSet,charm,matchStem,ys,goodAnimals,badAnimal,best,worst:worst.score<0?worst:null};
+}
+function loverWhyLabel(k){
+  return {
+    harmony:L('배우자 자리와 육합(六合)','Six-harmony with your spouse palace'),
+    trine:L('배우자 자리와 삼합(三合)','Three-harmony with your spouse palace'),
+    peach:L('도화(桃花)가 뜨는 달','Peach-blossom month'),
+    spouseStem:L('배우자의 별이 들어오는 달','Your spouse star arrives'),
+    spouseBranch:L('배우자의 기운이 은근히 도는 달','Spouse energy quietly present'),
+    noble:L('천을귀인이 돕는 달','Nobleman month'),
+    clash:L('배우자 자리와 충(沖) — 관계 변화','Clash with spouse palace — change in relationships'),
+    harm:L('배우자 자리와 해(害) — 오해 주의','Harm with spouse palace — watch for misunderstandings')
+  }[k];
+}
+function loverMonthLabel(o){
+  return LANG==='en'
+    ?new Date(Date.UTC(o.y,o.m-1,1)).toLocaleDateString('en-US',{year:'numeric',month:'long',timeZone:'UTC'})
+    :o.y+'년 '+o.m+'월';
+}
+function renderLover(){
+  if(!currentLover) return;
+  const a=currentLover.a;
+  const name=currentLover.name;
+  const who=name?exEsc(name)+L('님','') : L('당신','You');
+  document.getElementById('loverTag').textContent=currentLover.isExample?XS('exampleTag'):XS('myTag');
+  const charmMsg=a.charm>=85?L('주변의 시선을 한 몸에 받는 매력','Magnetic charm that turns heads')
+    :a.charm>=70?L('함께 있을수록 빠져드는 은근한 매력','A quiet charm that grows the longer people know you')
+    :L('알아볼수록 진가가 드러나는 진국 매력','A genuine charm that shines once people get to know you');
+  const animalPills=a.goodAnimals.map(function(b){ return '<span class="ex-pill good">'+exAnimal(BRANCHES[b])+'</span>'; }).join('')+
+    '<span class="ex-pill bad">'+L('조심: ','Careful: ')+exAnimal(BRANCHES[a.badAnimal])+'</span>';
+  document.getElementById('loverHero').innerHTML=
+    '<div class="ex-hero-card">'+
+      '<div class="ex-kicker">'+(LANG==='en'?(name?exEsc(name)+'\'s romantic charm':'Your romantic charm'):who+'의 연애 매력 지수')+'</div>'+
+      '<div class="ex-score">'+a.charm+'<small>/100</small></div>'+
+      '<div class="ex-meter"><span style="width:'+a.charm+'%"></span></div>'+
+      '<div class="ex-sub">'+charmMsg+' · '+L('잘 맞는 띠','Best-matched signs')+'</div>'+
+      '<div class="ex-pills">'+animalPills+'</div>'+
+    '</div>';
+
+  const spouseLabel=exElFullClose(a.spouseEl);
+  const starTitle=L('나의 연애 스타일','Your love style');
+  const starBody=L('배우자의 별은 '+spouseLabel+', 사주에 '+a.spouseN+'개 있어요. ','Your spouse star is '+spouseLabel+', and it appears '+a.spouseN+' time(s) in your chart. ')+SPOUSE_STAR_TEXT[a.level][LANG==='en'?1:0];
+  const peachBody=a.peachN>0
+    ?L('사주에 도화가 '+a.peachN+'개 있어요. 가만히 있어도 사람을 끄는 분위기가 있어 첫인상에서 호감을 얻기 쉽습니다. 다만 인기가 많은 만큼 진심을 확실히 표현해주는 것이 중요해요.','Your chart holds '+a.peachN+' peach blossom(s). You draw people in without trying and make a strong first impression; with that popularity, showing your sincerity clearly really matters.')
+    :L('사주 원국에는 도화가 없어요. 화려한 첫인상보다 오래 볼수록 매력이 쌓이는 타입이라, 꾸준히 만나는 모임이나 일터에서 인연이 깊어집니다. 도화가 들어오는 달('+exAnimal(BRANCHES[a.peachSet[0]])+' 달)에는 매력이 한층 빛나요.','There is no peach blossom in your natal chart. Your appeal builds over time rather than at first glance, so bonds deepen in regular groups or at work. In peach-blossom months ('+exAnimal(BRANCHES[a.peachSet[0]])+') your charm shines brighter.');
+  const palaceEl=a.profile.day.branch.el;
+  const ms=a.matchStem;
+  const msLabel=exStemLabel(ms);
+  const matchBody=L('내 일간 '+exStemLabel(a.profile.day.stem).replace(/\(.*\)/,'')+'('+a.profile.day.stem.hj+')'+exJosa(a.profile.day.stem.h,'과','와')+' 천간합을 이루는 '+msLabel+' 일간이 찰떡궁합이에요. ','Your day stem '+exStemLabel(a.profile.day.stem)+' combines with '+msLabel+', your ideal match. ')+STEM_LOVE_TYPE[ms.h][LANG==='en'?1:0]+L('. 또 '+exElFullClose(a.ys)+' 기운이 강한 사람은 내 부족한 부분을 채워줍니다.','. People strong in '+exElFullClose(a.ys)+' also fill in what you lack.');
+  const placeBody=L('만남의 장소: ','Where to meet: ')+MEET_PLACE[a.spouseEl][LANG==='en'?1:0]+'. '+L('행운의 색: ','Lucky colours: ')+LUCKY_COLOR[a.spouseEl][LANG==='en'?1:0]+'.';
+  document.getElementById('loverCards').innerHTML=
+    exCard('💗',starTitle,starBody)+
+    exCard('🌸',L('도화(桃花) 매력','Peach-blossom charm'),peachBody)+
+    exCard('🏡',L('내 짝의 모습','Your partner\'s vibe'),PALACE_TEXT[palaceEl][LANG==='en'?1:0])+
+    exCard('💞',L('찰떡궁합 일간','Ideal day stem'),matchBody)+
+    exCard('📍',L('만남의 장소 · 행운의 색','Where to meet · lucky colour'),placeBody);
+
+  document.getElementById('loverMonths').innerHTML=a.best.map(function(o,i){
+    const pills=o.why.filter(function(w){ return w[1]>0; }).map(function(w){ return '<span class="ex-pill good">'+loverWhyLabel(w[0])+'</span>'; }).join(' ');
+    const body=(pills||L('큰 충돌 없이 무난하게 흐르는 달이라, 먼저 다가가면 결과가 좋아요.','A calm month with no clashes; taking the first step pays off.'));
+    return exRow(['🥇','🥈','🥉'][i],loverMonthLabel(o)+' · '+exGzLabel(o.pillar),'',' <span class="ex-grade '+(i===0?'g3':'g2')+'">'+L('인연 운 ','Love luck ')+'★'.repeat(Math.max(1,Math.min(5,Math.round(o.score/2)+1)))+'</span>').replace('</h4>','</h4><div class="ex-pills" style="justify-content:flex-start;margin-top:8px;">'+body+'</div>');
+  }).join('')+(a.worst?exRow('⚠️',loverMonthLabel(a.worst)+' · '+exGzLabel(a.worst.pillar),
+    a.worst.why.filter(function(w){ return w[1]<0; }).map(function(w){ return loverWhyLabel(w[0]); }).join(', ')+L(' — 이 달에는 감정적인 결정보다 대화를 늘려주세요.',' — talk things through rather than making emotional decisions this month.'),
+    ' <span class="ex-grade g0">'+L('조심','Careful')+'</span>'):'');
+
+  const idx=buildCelebIndex();
+  let pool=idx[ms.h]||[];
+  let exact=true;
+  if(!pool.length){
+    exact=false;
+    pool=CELEBRITIES.filter(function(c){ return computeFourPillars(c.y,c.m,c.d,12,0,true).day.stem.el===a.ys; });
+  }
+  const celebEl=document.getElementById('loverCeleb');
+  if(!pool.length){ celebEl.innerHTML=''; return; }
+  const pick=pool[Math.abs(hashSeed(todayKey()+'|lover|'+ms.h))%pool.length];
+  const pickName=LANG==='en'?pick.nameEn:pick.name;
+  celebEl.innerHTML=celebCardHtml({
+    pick:pick,
+    badge:exact?L('찰떡궁합 일간 '+msLabel,'Ideal day stem '+msLabel):L('나를 채워주는 '+exElFullClose(a.ys)+' 기운','Fills your '+exElFullClose(a.ys)),
+    commonHead:L('이런 사람이 잘 맞아요','Why this type suits you'),
+    commonHtml:'<p>'+(exact
+      ?L(pickName+'처럼 '+msLabel+' 일간을 가진 사람은 내 일간과 천간합을 이뤄, 처음 만나도 오래 알던 사이처럼 편안함을 느끼기 쉽습니다.','People who share '+pickName+'\'s day stem '+msLabel+' combine with yours, so even a first meeting can feel like an old friendship.')
+      :L(pickName+'처럼 '+exElFullClose(a.ys)+' 기운이 강한 사람은 내 사주에 부족한 기운을 채워주는 든든한 짝이 됩니다.','People strong in '+exElFullClose(a.ys)+', like '+pickName+', fill in what your chart lacks.'))+'</p>'+
+      '<p>'+STEM_LOVE_TYPE[ms.h][LANG==='en'?1:0]+'.</p>',
+    othersHead:L('같은 일간의 다른 유명인','Others with this day stem'),
+    others:pool.filter(function(c){ return c!==pick; }).slice(0,4)
+  });
+}
+function runLover(isExample,scroll){
+  const b=exReadBirth('lover');
+  if(!b.dateVal){ showToast(XS('needDate')); return; }
+  const name=document.getElementById('loverName').value.trim();
+  if(!isExample) exSave({birth:b,loverName:name});
+  currentLover={a:loverAnalyze(exProfileOf(b),b.gender),name,isExample:!!isExample};
+  renderLover();
+  if(scroll) document.getElementById('loverResult').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* =====================================================================
+   2) 꿈 해몽
+   k: 한국어 검색어(단어 앞이 한글이 아닐 때만 인정), e: 영어 검색어(단어 경계)
+   t: good 길몽 / money 재물몽 / taemong 태몽 / bad 흉몽 / mind 심리몽, s: 길흉 점수
+   ===================================================================== */
+const DREAM_DB=[
+  {i:'🐷',nk:'돼지',ne:'Pig',k:['돼지','멧돼지','새끼돼지'],e:['pig','pigs','boar','piglet'],t:'money',s:3,
+    ko:'대표적인 재물 길몽입니다. 돼지가 집에 들어오거나 품에 안기면 뜻밖의 돈과 복이 들어온다고 보며, 여러 마리일수록 복이 큽니다.',en:'The classic wealth dream. A pig entering your home or your arms signals unexpected money and blessings; the more pigs, the bigger the luck.'},
+  {i:'🐉',nk:'용',ne:'Dragon',k:['용이','용을','용과','용꿈','용 ','청룡','황룡','흑룡'],e:['dragon','dragons'],t:'taemong',s:3,
+    ko:'최고의 길몽 중 하나로, 승진·합격·큰 성공을 뜻합니다. 용이 하늘로 오르면 크게 이름을 떨칠 징조이고, 태몽이라면 큰 인물이 될 아이를 뜻합니다.',en:'One of the best dreams: promotion, passing an exam, great success. A dragon rising to the sky foretells fame; as a conception dream it means a remarkable child.'},
+  {i:'🐍',nk:'뱀',ne:'Snake',k:['뱀','구렁이','큰뱀'],e:['snake','snakes','serpent','python'],t:'taemong',s:2,
+    ko:'뱀, 특히 큰 구렁이는 재물과 태몽을 뜻하는 길몽입니다. 뱀에게 물리는 꿈도 재물이나 인연이 나에게 붙는다는 좋은 의미로 봅니다.',en:'Snakes, especially large ones, are lucky signs of wealth and conception. Even being bitten is read as wealth or a bond attaching itself to you.'},
+  {i:'🐯',nk:'호랑이',ne:'Tiger',k:['호랑이','범이','백호'],e:['tiger','tigers'],t:'taemong',s:2,
+    ko:'권위와 힘을 상징합니다. 호랑이가 나를 따르거나 집에 들어오면 귀인을 만나거나 높은 자리에 오를 징조이며, 태몽이라면 씩씩한 아이를 뜻합니다.',en:'A symbol of power and authority. A tiger following you or entering your home foretells a helpful patron or a rise in status; as a conception dream, a bold child.'},
+  {i:'💩',nk:'똥',ne:'Poop',k:['똥','대변','변기에 똥','인분'],e:['poop','feces','faeces','dung'],t:'money',s:3,
+    ko:'똥을 밟거나 몸에 묻는 꿈은 대표적인 재물 길몽입니다. 양이 많을수록, 냄새가 심할수록 들어오는 재물이 크다고 봅니다.',en:'Stepping in or being covered in poop is a classic wealth dream. The more there is, the bigger the money coming your way.'},
+  {i:'🔥',nk:'불',ne:'Fire',k:['불이','불길','불꽃','불타','화재','불을','불난','불나'],e:['fire','flames','burning','blaze'],t:'good',s:2,
+    ko:'활활 타오르는 불은 번창과 성공을 뜻하는 길몽입니다. 집이나 가게에 불이 크게 나면 사업이 일어나고, 불이 꺼지는 꿈은 기세가 약해질 수 있음을 알립니다.',en:'Roaring fire means prosperity and success. A house or shop ablaze foretells a booming business; a fire going out warns that momentum may fade.'},
+  {i:'💧',nk:'맑은 물',ne:'Clear water',k:['맑은 물','물이 넘','샘물','물을 마','냇물','시냇물','우물'],e:['water','stream'],t:'good',s:2,
+    ko:'맑은 물은 재물과 건강, 막힌 일이 풀리는 흐름을 뜻합니다. 물이 넘쳐흐르면 재물이 넘치고, 흙탕물이라면 감정이나 일이 잠시 혼탁해질 수 있습니다.',en:'Clear water means wealth, health and blocked matters flowing again. Overflowing water is overflowing fortune; muddy water hints at a temporarily cloudy mood or situation.'},
+  {i:'🌊',nk:'홍수·파도',ne:'Flood / waves',k:['홍수','파도','해일','쓰나미','물난리'],e:['flood','tsunami','waves','tidal'],t:'good',s:1,
+    ko:'큰물이 밀려오는 꿈은 큰 변화와 함께 재물이 몰려온다는 뜻으로 봅니다. 물에 휩쓸려 괴로웠다면 감당하기 벅찬 일이 있다는 마음의 신호이기도 합니다.',en:'Great waters rushing in mean big change and a surge of wealth. If you felt swept away, it can also reflect feeling overwhelmed.'},
+  {i:'🦷',nk:'이빨 빠짐',ne:'Teeth falling out',k:['이빨','이가 빠','치아','앞니','어금니','이가 부러'],e:['teeth','tooth'],t:'bad',s:-2,
+    ko:'전통적으로 가족이나 가까운 사람에 대한 걱정, 무언가를 잃는 일을 뜻하는 흉몽입니다. 피가 나지 않고 시원했다면 묵은 문제가 해결되는 의미로 보기도 합니다.',en:'Traditionally an unlucky dream about worry for family or losing something. If it felt painless and relieving, it can mean an old problem is finally resolved.'},
+  {i:'⚰️',nk:'죽음',ne:'Death',k:['죽는','죽었','죽음','장례','죽이','상여'],e:['death','die','died','dying','funeral','dead'],t:'good',s:2,
+    ko:'겉보기와 달리 길몽입니다. 내가 죽는 꿈은 낡은 나를 벗고 새로 태어나는 재생의 의미이며, 장례식 꿈은 큰일이 마무리되고 새 출발을 한다는 뜻입니다.',en:'A lucky dream despite appearances. Dying yourself means shedding an old self and being reborn; a funeral means a big matter closing and a fresh start.'},
+  {i:'🧓',nk:'조상·돌아가신 분',ne:'Ancestors',k:['조상','돌아가신','할아버지','할머니','선산'],e:['ancestor','ancestors','grandfather','grandmother','grandma','grandpa'],t:'good',s:1,
+    ko:'조상이나 돌아가신 분이 밝은 얼굴로 나타나면 보살핌과 도움을 뜻합니다. 무언가를 건네주면 복을 받고, 근심스러운 얼굴이면 건강과 안전을 한 번 더 살피라는 신호입니다.',en:'Ancestors appearing with bright faces mean protection and help. If they hand you something, blessings follow; a worried face asks you to look after health and safety.'},
+  {i:'💰',nk:'돈',ne:'Money',k:['돈을','돈이','지폐','동전','현금'],e:['money','cash','coins','banknotes'],t:'mind',s:0,
+    ko:'전통 해몽에서 돈을 줍는 꿈은 오히려 작은 지출이나 근심이 생긴다는 반대 의미로 보기도 합니다. 돈을 남에게 주는 꿈은 근심이 사라지는 좋은 뜻입니다.',en:'In traditional reading, finding money can ironically mean small expenses or worries ahead, while giving money away means worries leaving you.'},
+  {i:'💍',nk:'금·보석',ne:'Gold / jewels',k:['금반지','황금','금덩이','보석','다이아','진주','금목걸이','반지'],e:['gold','jewel','jewels','diamond','pearl','ring'],t:'taemong',s:2,
+    ko:'금과 보석은 귀한 사람이나 재물, 명예를 뜻하는 길몽입니다. 반지를 받으면 좋은 인연이나 계약이 생기고, 태몽이라면 귀하게 자랄 아이를 뜻합니다.',en:'Gold and jewels mean a precious person, wealth or honour. Receiving a ring points to a new bond or contract; as a conception dream, a treasured child.'},
+  {i:'📝',nk:'시험',ne:'Exam',k:['시험','수능','답안','면접'],e:['exam','test','interview'],t:'mind',s:-1,
+    ko:'시험이나 면접을 보는 꿈은 지금 평가받는 듯한 부담이나 준비가 덜 됐다는 불안을 비춥니다. 실제 결과와는 관계없이 마음을 점검하라는 신호예요.',en:'Exams or interviews reflect the pressure of being judged or a fear of being unprepared. It is a nudge to check in with yourself, not a prediction.'},
+  {i:'🕳️',nk:'떨어짐',ne:'Falling',k:['떨어지','추락','낭떠러지','절벽'],e:['fall','falling','fell','cliff'],t:'bad',s:-1,
+    ko:'높은 곳에서 떨어지는 꿈은 지위나 자신감이 흔들릴까 하는 불안을 뜻합니다. 떨어지다 무사히 착지했다면 위기를 잘 넘긴다는 의미로 봅니다.',en:'Falling from a height reflects fear of losing status or confidence. Landing safely means you will get through the rough patch.'},
+  {i:'🕊️',nk:'하늘을 날다',ne:'Flying',k:['날아','하늘을 날','날았','비행하'],e:['fly','flying','flew','soaring'],t:'good',s:2,
+    ko:'자유롭게 하늘을 나는 꿈은 소원 성취와 지위 상승을 뜻하는 길몽입니다. 높이 날수록 큰 뜻을 이루고, 잘 날지 못했다면 아직 준비가 필요하다는 의미입니다.',en:'Flying freely means wishes coming true and a rise in status. The higher you fly, the bigger the achievement; struggling to fly means more preparation is needed.'},
+  {i:'🏃',nk:'쫓기다',ne:'Being chased',k:['쫓기','쫓아오','도망'],e:['chased','chasing','running away','escape'],t:'mind',s:-1,
+    ko:'무언가에 쫓기는 꿈은 피하고 싶은 일이나 스트레스를 마음이 정리하는 과정입니다. 끝내 도망쳤다면 문제를 벗어나고, 붙잡혔다면 정면으로 마주할 때라는 뜻입니다.',en:'Being chased is the mind processing something you want to avoid. Escaping means you will get clear; being caught says it is time to face it head on.'},
+  {i:'🩸',nk:'피',ne:'Blood',k:['피가','피를','피투성','코피'],e:['blood','bleeding'],t:'money',s:2,
+    ko:'전통 해몽에서 피는 재물을 뜻합니다. 피를 많이 흘리거나 옷에 묻을수록 큰 재물이 들어온다고 보며, 코피도 같은 길몽으로 봅니다.',en:'In traditional reading blood means wealth. The more blood, or the more it stains your clothes, the bigger the money; nosebleeds count too.'},
+  {i:'👶',nk:'아기',ne:'Baby',k:['아기','갓난','신생아'],e:['baby','infant','newborn'],t:'taemong',s:1,
+    ko:'아기는 새로운 시작과 계획을 뜻합니다. 귀여운 아기를 안으면 기쁜 일이 생기고, 실제 임신을 바라는 분에게는 태몽일 수 있습니다. 우는 아기는 작은 걱정거리를 뜻합니다.',en:'A baby means a new beginning or project. Holding a cute baby brings joy and may be a conception dream; a crying baby hints at small worries.'},
+  {i:'👰',nk:'결혼식',ne:'Wedding',k:['결혼','웨딩','신부','신랑','예식'],e:['wedding','marriage','bride','groom'],t:'mind',s:0,
+    ko:'결혼식 꿈은 인생의 큰 변화나 새로운 약속을 뜻합니다. 내가 결혼하면 일이 새 국면에 들어서고, 남의 결혼식이면 주변에 기쁜 소식이 생깁니다.',en:'A wedding signals a big change or a new commitment. Your own wedding means a new chapter at work or in life; someone else\'s brings happy news nearby.'},
+  {i:'🌸',nk:'꽃',ne:'Flowers',k:['꽃이','꽃을','꽃밭','장미','벚꽃','꽃다발'],e:['flower','flowers','rose','roses','bouquet','blossom'],t:'good',s:2,
+    ko:'활짝 핀 꽃은 사랑과 명예, 기쁜 소식을 뜻합니다. 꽃을 받으면 인기와 연애운이 오르고, 시든 꽃은 감정이 식거나 기회가 지나간다는 신호입니다.',en:'Flowers in full bloom mean love, honour and good news. Receiving flowers boosts popularity and romance; wilted flowers suggest fading feelings or a passing chance.'},
+  {i:'🍑',nk:'과일',ne:'Fruit',k:['복숭아','사과','과일','대추','포도','수박'],e:['fruit','peach','apple','grapes','watermelon','chestnut'],t:'taemong',s:2,
+    ko:'탐스러운 과일을 따거나 받는 꿈은 대표적인 태몽이자 결실의 길몽입니다. 노력한 일의 열매를 거두게 된다는 뜻이에요.',en:'Picking or receiving ripe fruit is a classic conception dream and a sign of harvest: your efforts are about to bear fruit.'},
+  {i:'🐟',nk:'물고기',ne:'Fish',k:['물고기','잉어','붕어','고기를 잡','금붕어'],e:['fish','carp','goldfish'],t:'taemong',s:2,
+    ko:'크고 싱싱한 물고기는 재물과 태몽을 뜻합니다. 물고기를 잡으면 원하는 것을 손에 넣고, 잉어는 특히 출세와 합격을 상징합니다.',en:'Big, lively fish mean wealth or conception. Catching one means getting what you want; carp in particular symbolise success and passing exams.'},
+  {i:'🐢',nk:'거북이',ne:'Turtle',k:['거북'],e:['turtle','tortoise'],t:'good',s:2,
+    ko:'거북은 장수와 안정, 꾸준한 재물을 뜻하는 길몽입니다. 거북이 집에 들어오면 오래 지속되는 복이 찾아옵니다.',en:'Turtles mean long life, stability and steady wealth. A turtle entering your home brings lasting good fortune.'},
+  {i:'🐦',nk:'새',ne:'Bird',k:['새가','새를','새떼','까치','봉황','학이','독수리'],e:['bird','birds','eagle','magpie','phoenix','crane'],t:'good',s:1,
+    ko:'새는 소식과 기회를 뜻합니다. 까치는 반가운 손님, 봉황과 학은 큰 명예를 상징하며, 새가 날아가 버리면 기회를 놓치지 않도록 주의하라는 뜻입니다.',en:'Birds bring news and opportunities. Magpies mean welcome visitors, phoenixes and cranes great honour; a bird flying away warns not to miss a chance.'},
+  {i:'🐶',nk:'개',ne:'Dog',k:['강아지','개가','개를','개한테','진돗개'],e:['dog','dogs','puppy'],t:'mind',s:0,
+    ko:'개는 믿음직한 친구와 협력자를 뜻합니다. 개가 반기면 좋은 사람이 곁에 오고, 개에게 물리면 가까운 사람과의 오해나 배신을 조심하라는 신호입니다.',en:'Dogs stand for loyal friends and allies. A welcoming dog brings good people close; being bitten warns of misunderstanding or betrayal by someone near.'},
+  {i:'🐱',nk:'고양이',ne:'Cat',k:['고양이','냥이'],e:['cat','cats','kitten'],t:'bad',s:-1,
+    ko:'전통 해몽에서 고양이는 의심과 질투, 몰래 다가오는 손해를 뜻해 조심하라는 꿈으로 봅니다. 고양이를 쫓아내면 근심이 사라집니다.',en:'Traditionally cats mean suspicion, jealousy or a loss creeping up, so stay alert. Chasing a cat away means worries leave.'},
+  {i:'🏠',nk:'집',ne:'House',k:['새집','집이','집을','대궐','이사'],e:['house','home','mansion','moving'],t:'good',s:1,
+    ko:'집은 나 자신과 생활의 기반을 뜻합니다. 크고 새 집으로 옮기면 형편이 나아지고, 집이 무너지면 건강이나 기반을 점검하라는 뜻입니다.',en:'A house represents you and your foundations. Moving to a bigger, newer house means life improving; a collapsing house asks you to check your health and base.'},
+  {i:'🚗',nk:'차·사고',ne:'Car / accident',k:['자동차','차를','운전','교통사고','사고가'],e:['car','driving','accident','crash'],t:'mind',s:-1,
+    ko:'차는 인생의 방향과 통제력을 뜻합니다. 순조롭게 달리면 계획대로 흘러가고, 사고나 고장은 속도를 늦추고 주변을 살피라는 경고입니다.',en:'A car stands for your direction and control. Smooth driving means plans on track; crashes or breakdowns tell you to slow down and look around.'},
+  {i:'🏊',nk:'물에 빠짐',ne:'Drowning',k:['물에 빠','익사','가라앉'],e:['drowning','drown','sinking'],t:'bad',s:-1,
+    ko:'물에 빠지는 꿈은 감당하기 벅찬 감정이나 일에 휩쓸린 상태를 비춥니다. 스스로 헤엄쳐 나왔다면 어려움을 이겨낸다는 뜻입니다.',en:'Drowning mirrors being overwhelmed by feelings or work. Swimming out on your own means you will overcome it.'},
+  {i:'🌧️',nk:'비',ne:'Rain',k:['비가','소나기','빗속'],e:['rain','raining','shower'],t:'good',s:1,
+    ko:'시원하게 내리는 비는 근심을 씻어내고 메마른 일에 생기가 도는 길몽입니다. 폭우에 갇혔다면 잠시 쉬어가라는 뜻입니다.',en:'Refreshing rain washes away worries and revives stalled matters. Being trapped in a downpour suggests taking a short rest.'},
+  {i:'❄️',nk:'눈',ne:'Snow',k:['눈이 내','눈이 와','눈사람','함박눈','설경'],e:['snow','snowing','snowman'],t:'good',s:1,
+    ko:'하얀 눈은 깨끗한 새 출발과 소원 성취를 뜻합니다. 눈이 쌓이면 재물이 쌓이고, 녹는 눈은 묵은 갈등이 풀린다는 뜻입니다.',en:'White snow means a clean start and wishes granted. Snow piling up is wealth piling up; melting snow means old conflicts dissolving.'},
+  {i:'☀️',nk:'해',ne:'Sun',k:['해가','태양','햇빛','일출','해돋'],e:['sun','sunrise','sunshine'],t:'taemong',s:3,
+    ko:'떠오르는 해는 최고의 길몽 중 하나로, 큰 명예와 성공, 귀한 인물의 탄생(태몽)을 뜻합니다. 해를 품에 안으면 크게 이름을 떨칩니다.',en:'A rising sun is among the luckiest dreams: great honour, success, or the birth of a remarkable person. Holding the sun means wide renown.'},
+  {i:'🌕',nk:'달',ne:'Moon',k:['달이','달을','보름달','달빛'],e:['moon','moonlight','full moon'],t:'taemong',s:2,
+    ko:'밝은 보름달은 소원 성취와 좋은 인연을 뜻하며, 태몽으로는 곱고 지혜로운 아이를 상징합니다. 달이 가려지면 잠시 기다림이 필요합니다.',en:'A bright full moon means wishes coming true and good relationships; as a conception dream, a graceful, wise child. A hidden moon means a short wait.'},
+  {i:'⭐',nk:'별',ne:'Stars',k:['별이','별을','별똥별','유성'],e:['star','stars','shooting star','meteor'],t:'good',s:2,
+    ko:'반짝이는 별은 희망과 재능, 이름을 알리는 일을 뜻합니다. 별똥별을 보면 오래 바라던 일이 이뤄질 징조입니다.',en:'Shining stars mean hope, talent and becoming known. A shooting star foretells a long-held wish coming true.'},
+  {i:'⛰️',nk:'산',ne:'Mountain',k:['산에','산을','산꼭대기','정상에','등산'],e:['mountain','mountains','summit','climbing'],t:'good',s:1,
+    ko:'산에 오르는 꿈은 목표를 향해 나아가는 과정입니다. 정상에 서면 큰 뜻을 이루고, 오르다 힘들었다면 조금 더 버티면 된다는 응원입니다.',en:'Climbing a mountain is the journey toward a goal. Reaching the top means a great achievement; struggling means you only need to hold on a little longer.'},
+  {i:'🌈',nk:'무지개',ne:'Rainbow',k:['무지개'],e:['rainbow'],t:'good',s:2,
+    ko:'무지개는 어려움 뒤에 찾아오는 행운과 희망을 뜻합니다. 소원하던 일에 좋은 소식이 들려올 징조예요.',en:'A rainbow means luck and hope after hardship, a sign that good news about a wish is coming.'},
+  {i:'👻',nk:'귀신',ne:'Ghost',k:['귀신','유령','악령','가위'],e:['ghost','ghosts','spirit','demon'],t:'mind',s:-1,
+    ko:'귀신 꿈은 몸과 마음이 지쳐 있거나 해결하지 못한 걱정이 있다는 신호입니다. 귀신을 물리치면 근심을 이겨내고 운이 트입니다.',en:'Ghosts signal exhaustion or unresolved worries. Driving a ghost away means overcoming them and luck opening up.'},
+  {i:'🌟',nk:'연예인·유명인',ne:'Celebrity',k:['연예인','아이돌','영화배우','배우가','배우를','배우와','가수','유명인'],e:['celebrity','famous','idol','actor','singer'],t:'good',s:1,
+    ko:'유명인과 친해지는 꿈은 인기가 오르고 내 능력을 인정받을 징조입니다. 함께 식사하거나 대화하면 귀인의 도움을 받습니다.',en:'Getting close to a celebrity foretells rising popularity and recognition. Sharing a meal or a talk means help from an influential person.'},
+  {i:'💔',nk:'전 애인',ne:'Ex-partner',k:['전 애인','전남친','전여친','헤어진','옛 연인','전 남자친구','전 여자친구'],e:['ex','ex-boyfriend','ex-girlfriend','former partner'],t:'mind',s:0,
+    ko:'전 애인이 나오는 꿈은 그 사람보다 그 시절의 나, 정리되지 않은 감정을 뜻하는 경우가 많습니다. 새로운 관계를 준비하라는 마음의 정리 과정이에요.',en:'An ex usually represents who you were back then, or feelings not yet settled, more than the person. It is the mind tidying up before something new.'},
+  {i:'💋',nk:'키스·포옹',ne:'Kiss / hug',k:['키스','뽀뽀','포옹','안아'],e:['kiss','kissing','hug','hugging'],t:'good',s:1,
+    ko:'다정한 키스나 포옹은 가까운 사람과의 화해, 새로운 연애운, 협력이 잘 풀린다는 뜻입니다.',en:'A tender kiss or hug means reconciliation, new romance or smooth cooperation.'},
+  {i:'🤰',nk:'임신',ne:'Pregnancy',k:['임신','배가 불'],e:['pregnant','pregnancy'],t:'taemong',s:2,
+    ko:'임신하는 꿈은 새로운 계획이나 아이디어가 자라고 있다는 뜻의 길몽입니다. 곧 결실을 볼 일이 생깁니다.',en:'Being pregnant means a new plan or idea is growing within you, and something is about to come to fruition.'},
+  {i:'✂️',nk:'머리카락',ne:'Hair',k:['머리카락','머리를 자','머리가 빠','삭발','탈모'],e:['hair','haircut','bald'],t:'bad',s:-1,
+    ko:'머리카락이 잘리거나 빠지는 꿈은 기운이 빠지거나 무언가를 잃을까 하는 불안을 뜻합니다. 스스로 자르면 과감한 변화와 새 출발을 뜻합니다.',en:'Hair being cut or falling out suggests fading energy or fear of loss. Cutting it yourself means a bold change and a fresh start.'},
+  {i:'👟',nk:'신발',ne:'Shoes',k:['신발','구두','운동화'],e:['shoe','shoes','sneakers'],t:'bad',s:-1,
+    ko:'신발을 잃어버리는 꿈은 관계나 자리에 변화가 생길 수 있음을 알립니다. 새 신발을 신으면 새로운 자리나 인연이 생깁니다.',en:'Losing shoes warns of change in a relationship or position. Putting on new shoes means a new role or relationship.'},
+  {i:'🔑',nk:'열쇠',ne:'Key',k:['열쇠','자물쇠'],e:['key','keys','lock'],t:'good',s:1,
+    ko:'열쇠를 얻는 꿈은 막혀 있던 문제의 해결책을 찾거나 새로운 기회의 문이 열린다는 뜻입니다.',en:'Finding a key means solving a stuck problem or a new door of opportunity opening.'},
+  {i:'🪞',nk:'거울',ne:'Mirror',k:['거울'],e:['mirror'],t:'mind',s:0,
+    ko:'거울은 나 자신을 돌아보라는 뜻입니다. 맑은 거울은 좋은 평판을, 깨진 거울은 관계에 금이 가지 않도록 조심하라는 신호입니다.',en:'A mirror asks you to look at yourself. A clear one means a good reputation; a broken one warns you to protect a relationship.'},
+  {i:'🚽',nk:'화장실',ne:'Toilet',k:['화장실','변기'],e:['toilet','bathroom','restroom'],t:'money',s:1,
+    ko:'화장실에서 시원하게 일을 보는 꿈은 근심이 풀리고 재물이 들어오는 길몽입니다. 화장실을 못 찾으면 해소되지 않은 스트레스를 뜻합니다.',en:'Relieving yourself comfortably means worries clearing and money coming in. Not finding a toilet points to stress that has no outlet yet.'},
+  {i:'🔪',nk:'칼',ne:'Knife',k:['칼을','칼에','칼로','칼이'],e:['knife','sword','blade'],t:'mind',s:0,
+    ko:'칼은 결단과 권한을 뜻합니다. 칼을 쥐면 중요한 결정을 내릴 힘이 생기고, 칼에 다치면 말과 갈등을 조심하라는 뜻입니다.',en:'A knife stands for decision and authority. Holding one gives you the power to decide; being cut warns you to mind your words and conflicts.'},
+  {i:'🌋',nk:'지진·전쟁',ne:'Earthquake / war',k:['지진','전쟁','폭탄','총을','총에'],e:['earthquake','war','bomb','gun','shooting'],t:'bad',s:-1,
+    ko:'큰 재난이나 전쟁 꿈은 주변 환경이 크게 흔들리거나 갈등이 커지고 있음을 비춥니다. 무사히 살아남았다면 위기를 기회로 바꿀 수 있습니다.',en:'Disasters or war mirror upheaval or growing conflict around you. Surviving unharmed means you can turn the crisis into an opportunity.'},
+  {i:'🧭',nk:'길을 잃음',ne:'Getting lost',k:['길을 잃','헤매','미로'],e:['lost','maze','wandering'],t:'mind',s:-1,
+    ko:'길을 잃는 꿈은 방향을 정하지 못한 고민을 뜻합니다. 결국 길을 찾았다면 머지않아 답이 보입니다.',en:'Getting lost reflects indecision about your direction. Finding your way in the end means the answer is near.'},
+  {i:'✈️',nk:'비행기',ne:'Airplane',k:['비행기','공항'],e:['airplane','plane','airport','flight'],t:'good',s:1,
+    ko:'비행기를 타는 꿈은 큰 목표를 향한 도약, 해외나 먼 곳과의 인연을 뜻합니다. 놓치면 준비를 서두르라는 신호입니다.',en:'Boarding a plane means a leap toward a big goal or ties with distant places. Missing it says to hurry your preparations.'},
+  {i:'👑',nk:'왕·대통령',ne:'King / president',k:['대통령','임금','왕이','왕을','왕비','여왕'],e:['king','queen','president','emperor'],t:'good',s:3,
+    ko:'왕이나 대통령을 만나는 꿈은 최고의 귀인을 만나거나 승진·합격 등 큰 명예를 얻는 길몽입니다.',en:'Meeting a king or president means meeting a powerful patron or winning great honour such as promotion or passing an exam.'},
+  {i:'🍚',nk:'쌀·밥',ne:'Rice / meal',k:['쌀','밥을','밥이','떡'],e:['rice','meal','feast'],t:'money',s:1,
+    ko:'쌀이 가득하거나 맛있게 밥을 먹는 꿈은 먹고살 걱정이 없는 풍요를 뜻합니다. 떡을 받으면 뜻밖의 이득이 생깁니다.',en:'Plenty of rice or a hearty meal means abundance with no worries about livelihood. Receiving rice cakes brings unexpected gains.'},
+  {i:'👗',nk:'새 옷',ne:'New clothes',k:['새 옷','옷을','한복','정장'],e:['clothes','dress','suit','outfit'],t:'good',s:1,
+    ko:'새 옷을 입는 꿈은 새로운 역할과 지위를 뜻합니다. 잘 어울리면 좋은 평가를 받고, 옷이 찢어지면 체면이 상하지 않게 조심하세요.',en:'New clothes mean a new role or status. If they suit you, praise follows; torn clothes warn you to protect your reputation.'},
+  {i:'🐀',nk:'쥐',ne:'Rat',k:['쥐가','쥐를','생쥐'],e:['rat','rats','mouse','mice'],t:'bad',s:-1,
+    ko:'쥐는 작은 손해와 걱정거리를 뜻합니다. 쥐를 잡거나 쫓아내면 손해를 막고, 쥐가 많으면 새는 돈을 살펴보세요.',en:'Rats mean small losses and nagging worries. Catching or chasing them off prevents loss; many rats say check where money is leaking.'},
+  {i:'🐛',nk:'벌레',ne:'Bugs',k:['벌레','바퀴벌레','거미','구더기'],e:['bug','bugs','insect','insects','cockroach','spider','maggot'],t:'mind',s:-1,
+    ko:'벌레는 사소하지만 신경 쓰이는 걱정거리를 뜻합니다. 벌레를 없애면 문제가 해결되고, 구더기가 많으면 오히려 재물이 늘어나는 길몽으로 보기도 합니다.',en:'Bugs mean small but bothersome worries. Getting rid of them solves the issue; lots of maggots are traditionally read as growing wealth.'},
+  {i:'🐮',nk:'소',ne:'Cow / ox',k:['소가','소를','황소','젖소','송아지'],e:['cow','cows','ox','bull','calf'],t:'money',s:2,
+    ko:'소는 성실하게 쌓이는 재산과 든든한 협력자를 뜻합니다. 소가 집에 들어오면 재물이 늘고, 황소는 큰 일을 해낼 힘을 상징합니다.',en:'Cows mean wealth built through steady work and reliable partners. A cow entering your home increases wealth; a bull symbolises the strength for big tasks.'},
+  {i:'🐎',nk:'말',ne:'Horse',k:['말을 타','백마','말이 달','망아지','말을 탔'],e:['horse','horses','pony','riding'],t:'good',s:2,
+    ko:'말을 타고 달리는 꿈은 빠른 발전과 승진, 좋은 소식을 뜻합니다. 백마는 특히 귀한 인연과 명예를 상징합니다.',en:'Riding a galloping horse means fast progress, promotion and good news; a white horse especially symbolises a precious bond and honour.'}
+];
+const DREAM_CHIPS=[['돼지','돼지'],['용','용꿈'],['뱀','뱀'],['똥','똥'],['불','불길'],['맑은 물','맑은 물'],['이빨','이빨'],['죽음','죽음'],['조상','조상'],['하늘을 날다','하늘을 날았어요'],['쫓기다','쫓기는 꿈'],['피','피가 났어요'],['아기','아기'],['꽃','꽃다발'],['과일','과일'],['물고기','물고기'],['해','태양'],['달','보름달'],['시험','시험'],['떨어지다','떨어지는 꿈'],['귀신','귀신'],['전 애인','전 애인'],['신발','신발'],['고양이','고양이']];
+const DREAM_MOODS=['good','scary','sad','strange'];
+const DREAM_MOOD_LABEL={good:['😊 좋았어요','😊 Good'],scary:['😱 무서웠어요','😱 Scared'],sad:['😢 슬펐어요','😢 Sad'],strange:['🤔 이상했어요','🤔 Strange']};
+const DREAM_MOOD_TEXT={
+  good:['깨어났을 때 기분이 좋았다면, 꿈속 상징의 좋은 기운이 그대로 하루에 이어진다고 봅니다. 오늘 떠오르는 일은 미루지 말고 시작해보세요.','Waking up happy means the good energy of the dream carries straight into your day. Start whatever comes to mind today rather than putting it off.'],
+  scary:['무서운 꿈은 몸과 마음이 긴장해 있다는 신호이기도 합니다. 전통 해몽에서는 흉해 보이는 꿈이 오히려 액땜이 된다고 보니, 너무 걱정하지 말고 오늘은 무리하지 않는 하루를 보내세요.','Frightening dreams often mean body and mind are tense. Traditional reading says scary dreams can actually ward off bad luck, so don\'t worry too much and keep today gentle.'],
+  sad:['슬픈 꿈은 미처 표현하지 못한 감정이 꿈에서 흘러나온 것입니다. 꿈에서 울면 실제로는 근심이 씻겨 나간다고 보니, 오늘은 마음을 털어놓을 사람과 이야기를 나눠보세요.','Sad dreams let out feelings you have not expressed. Crying in a dream is said to wash worries away, so talk to someone you trust today.'],
+  strange:['앞뒤가 맞지 않는 이상한 꿈은 머릿속 생각과 기억을 정리하는 과정입니다. 꿈속에서 유난히 선명했던 장면 하나가 지금 가장 신경 쓰이는 일을 알려주고 있을지 몰라요.','Strange, disjointed dreams are the brain filing away thoughts and memories. The one scene that felt unusually vivid may point to what is on your mind most right now.']
+};
+const DREAM_TYPE_LABEL={good:['길몽','Lucky'],money:['재물몽','Wealth'],taemong:['태몽·길몽','Conception / lucky'],bad:['조심','Caution'],mind:['심리몽','Mind']};
+let dreamMood='good';
+let currentDream=null;
+function dreamEscRe(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\/* ================= 초기 로딩 ================= */'); }
+function dreamMatch(text){
+  const t=' '+text.toLowerCase()+' ';
+  return DREAM_DB.filter(function(d){
+    const ko=d.k.some(function(k){ return new RegExp('(^|[^가-힣])'+dreamEscRe(k.trim())).test(t)&&(k.slice(-1)!==' '||t.indexOf(k)>=0); });
+    const en=d.e.some(function(k){ return new RegExp('\\b'+dreamEscRe(k)+'\\b').test(t); });
+    return ko||en;
+  });
+}
+function renderDreamChips(){
+  document.getElementById('dreamChips').innerHTML=DREAM_CHIPS.map(function(c){
+    const d=dreamMatch(c[1])[0];
+    const label=LANG==='en'&&d?d.ne:c[0];
+    const word=LANG==='en'&&d?d.e[0]:c[1];
+    return '<button type="button" class="ex-chip" data-word="'+exEsc(word)+'">'+(d?d.i:'')+' '+exEsc(label)+'</button>';
+  }).join('');
+  document.getElementById('dreamMoodRow').innerHTML=DREAM_MOODS.map(function(m){
+    return '<label class="radio-chip"><input type="radio" name="dreamMood" value="'+m+'"'+(m===dreamMood?' checked':'')+'> <span>'+DREAM_MOOD_LABEL[m][LANG==='en'?1:0]+'</span></label>';
+  }).join('');
+}
+function renderDream(){
+  if(!currentDream) return;
+  const hits=currentDream.hits;
+  const mood=currentDream.mood;
+  const total=hits.reduce(function(s,d){ return s+d.s; },0);
+  const hasTaemong=hits.some(function(d){ return d.t==='taemong'; });
+  const hasMoney=hits.some(function(d){ return d.t==='money'; });
+  let verdict,cls;
+  if(!hits.length){ verdict=L('마음이 보내는 신호','A message from your mind'); cls='g1'; }
+  else if(total>=4){ verdict=L('대길몽(大吉夢)','A very lucky dream'); cls='g3'; }
+  else if(total>=1){ verdict=L('길몽(吉夢)','A lucky dream'); cls='g2'; }
+  else if(total>=-1){ verdict=L('평범한 꿈 · 심리몽','An ordinary, reflective dream'); cls='g1'; }
+  else { verdict=L('조심하라는 꿈','A dream of caution'); cls='g0'; }
+  const luckPct=hits.length?Math.max(10,Math.min(99,50+total*9)):50;
+  document.getElementById('dreamTag').textContent=todayDateLabel();
+  const pills=[];
+  if(hasTaemong) pills.push('<span class="ex-pill good">👶 '+L('태몽일 수 있어요','Possibly a conception dream')+'</span>');
+  if(hasMoney) pills.push('<span class="ex-pill good">💰 '+L('재물운 상승','Wealth luck rising')+'</span>');
+  pills.push('<span class="ex-pill">'+DREAM_MOOD_LABEL[mood][LANG==='en'?1:0]+'</span>');
+  document.getElementById('dreamHero').innerHTML=
+    '<div class="ex-hero-card">'+
+      '<div class="ex-kicker">'+L('이 꿈의 길흉','This dream\'s fortune')+'</div>'+
+      '<div class="ex-big">'+verdict+'</div>'+
+      '<div class="ex-score" style="font-size:clamp(30px,7vw,40px);">'+luckPct+'<small>/100</small></div>'+
+      '<div class="ex-meter"><span style="width:'+luckPct+'%"></span></div>'+
+      '<div class="ex-pills">'+pills.join('')+'</div>'+
+    '</div>';
+  document.getElementById('dreamSymbols').innerHTML=hits.length
+    ?hits.map(function(d){
+      const tl=DREAM_TYPE_LABEL[d.t][LANG==='en'?1:0];
+      const gc=d.s>=2?'g3':(d.s>=1?'g2':(d.s<0?'g0':''));
+      return exRow(d.i,LANG==='en'?d.ne:d.nk,LANG==='en'?d.en:d.ko,' <span class="ex-grade '+gc+'">'+tl+'</span>');
+    }).join('')
+    :'<div class="ex-empty">'+L('사전에 있는 꿈 상징을 찾지 못했어요. 꿈에 나온 동물·사람·장소·물건을 한두 단어로 적거나 위의 소재 버튼을 눌러보세요. 아래에는 깼을 때의 기분으로 풀이해드려요.','We could not find a known symbol. Try naming the animals, people, places or objects in a word or two, or tap the symbols above. Below is a reading based on how you felt.')+'</div>';
+  const advice=total>=1
+    ?L('좋은 꿈은 남에게 함부로 말하지 않아야 복이 달아나지 않는다는 말이 있어요. 오늘은 미뤄둔 연락이나 도전을 시작하기 좋은 날입니다.','Folk wisdom says not to tell anyone about a lucky dream so the luck stays with you. Today is a good day to start that call or challenge you have been putting off.')
+    :total<=-2
+      ?L('흉몽은 미리 조심하라는 예고일 뿐 정해진 미래가 아닙니다. 오늘은 큰 결정이나 무리한 일정은 피하고, 가까운 사람에게 안부를 전해보세요. 옛사람들은 흉몽을 꾸면 먼저 남에게 털어놓아 액을 흘려보냈답니다.','An unlucky dream is only an early warning, not a fixed future. Avoid big decisions or packed schedules today and check in on loved ones. People of old used to tell their bad dreams aloud to let the bad luck flow away.')
+      :L('특별히 좋거나 나쁜 징조보다는 요즘의 생각과 감정이 담긴 꿈이에요. 꿈에서 가장 기억에 남는 장면을 메모해두면 지금 내 마음이 무엇을 원하는지 알 수 있어요.','Less an omen than a reflection of your recent thoughts and feelings. Jot down the scene you remember most; it can tell you what your heart wants right now.');
+  document.getElementById('dreamAdvice').innerHTML=
+    '<h2 class="ex-section-head">'+L('깼을 때 기분으로 본 메시지','What your waking mood says')+'</h2>'+
+    '<div class="ex-list">'+exRow('💭',DREAM_MOOD_LABEL[mood][LANG==='en'?1:0],DREAM_MOOD_TEXT[mood][LANG==='en'?1:0])+
+    exRow('🍀',L('오늘의 조언','Today\'s advice'),advice)+'</div>';
+}
+function runDream(scroll){
+  const text=document.getElementById('dreamText').value.trim();
+  if(!text){ showToast(XS('dreamNeedText')); return; }
+  const m=document.querySelector('input[name="dreamMood"]:checked');
+  dreamMood=m?m.value:'good';
+  currentDream={text,hits:dreamMatch(text),mood:dreamMood};
+  document.getElementById('dreamResult').hidden=false;
+  renderDream();
+  if(scroll) document.getElementById('dreamResult').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* =====================================================================
+   3) 나의 전생
+   ===================================================================== */
+const PAST_ERAS=[
+  ['기원전 1300년경, 고대 이집트 테베','Thebes, Ancient Egypt, around 1300 BCE','나일강의 범람과 신전의 노랫소리가 일상이던 곳','where the Nile floods and temple chants shaped daily life'],
+  ['기원전 5세기, 고대 그리스 아테네','Athens, Classical Greece, 5th century BCE','광장에서 철학과 연극이 꽃피던 곳','where philosophy and theatre bloomed in the agora'],
+  ['8세기, 신라의 서라벌','Seorabeol (Gyeongju), Silla, 8th century','금관과 석탑, 불국사의 종소리가 울리던 천년 수도','a thousand-year capital of golden crowns, stone pagodas and temple bells'],
+  ['8세기, 당나라 장안','Chang\'an, Tang China, 8th century','비단길의 끝에서 세계의 상인과 시인이 모이던 대도시','the great city at the end of the Silk Road, full of merchants and poets'],
+  ['11세기, 헤이안 시대 교토','Kyoto, Heian Japan, 11th century','궁정의 시와 향, 계절의 정취를 즐기던 우아한 도읍','an elegant capital of court poetry, incense and seasonal beauty'],
+  ['12세기, 고려의 개경','Gaegyeong, Goryeo, 12th century','청자의 비췻빛과 벽란도 국제 무역항이 빛나던 곳','home of jade-green celadon and the bustling international port of Byeongnando'],
+  ['10세기, 바이킹 시대 노르웨이 피오르','Norwegian fjords, Viking Age, 10th century','긴 배를 띄워 미지의 바다로 나아가던 곳','where longships set out into unknown seas'],
+  ['13세기, 몽골 제국의 초원','The Mongol steppe, 13th century','끝없는 초원 위로 말과 게르가 이어지던 곳','where horses and gers stretched across endless grassland'],
+  ['15세기, 르네상스 피렌체','Florence, Renaissance Italy, 15th century','예술가와 발명가가 새로운 시대를 그려내던 도시','a city where artists and inventors sketched a new age'],
+  ['15세기, 잉카 제국의 쿠스코','Cusco, Inca Empire, 15th century','안데스 하늘 아래 돌길과 계단식 밭이 펼쳐진 곳','where stone roads and terraced fields lay under the Andean sky'],
+  ['18세기, 조선의 한양','Hanyang (Seoul), Joseon, 18th century','시전 거리와 서당, 한강 나루가 북적이던 도성','a walled capital of busy markets, village schools and Han River ferries'],
+  ['19세기, 빅토리아 시대 런던','Victorian London, 19th century','증기기관과 가스등, 신문과 박람회가 세상을 바꾸던 곳','where steam engines, gaslight, newspapers and great exhibitions changed the world']
+];
+const PAST_ROLES={
+  '갑':['새 땅을 일구며 마을의 집을 지어 올린 목수 장인','a master carpenter who cleared new land and raised the village\'s houses','🪓'],
+  '을':['약초를 길러 아픈 사람들을 살린 의원','a healer who grew herbs and nursed the sick back to health','🌿'],
+  '병':['광장에 모인 사람들을 웃고 울게 한 이야기꾼','a storyteller who made crowds in the square laugh and weep','🎭'],
+  '정':['등불 아래 밤새 책을 베껴 쓰던 학자','a scholar who copied books by lamplight through the night','🕯️'],
+  '무':['성문을 지키며 백성을 보호한 수비대장','a captain of the guard who kept the city gate and protected its people','🛡️'],
+  '기':['큰 부엌을 맡아 마을 전체를 먹여 살린 요리사','a cook who ran a great kitchen and fed the whole village','🍲'],
+  '경':['의리를 목숨처럼 여긴 검객','a swordsman who valued loyalty above life itself','⚔️'],
+  '신':['왕실의 보석과 장신구를 다듬던 세공사','a jeweller who cut gems and crafted ornaments for the royal court','💎'],
+  '임':['먼 바다를 누비며 세상의 물건을 실어 나른 무역상','a merchant who sailed distant seas carrying the world\'s goods','⛵'],
+  '계':['밤하늘의 별을 읽어 앞날을 내다보던 점성가','an astrologer who read the night sky to foresee what was coming','🔭']
+};
+const PAST_NATURE={
+  wood:['곧고 정직해 거짓을 싫어했고, 늘 새로운 일을 벌이며 주변 사람을 이끌었습니다.','Upright and honest, you hated lies and always started new ventures, leading those around you.'],
+  fire:['정이 많고 표현이 뜨거워 사람들이 늘 곁에 모였지만, 그만큼 상처도 쉽게 받았습니다.','Warm and expressive, you always had people around you, though you were easily hurt as well.'],
+  earth:['묵묵하고 듬직해 모두가 기대는 버팀목이었지만, 정작 자신의 마음은 잘 털어놓지 않았습니다.','Quiet and dependable, you were everyone\'s pillar but rarely shared your own feelings.'],
+  metal:['원칙과 의리를 지키는 사람이라 한번 맺은 약속은 끝까지 지켰고, 그 단호함으로 존경받았습니다.','A person of principle and loyalty, you kept every promise to the end and were respected for your resolve.'],
+  water:['생각이 깊고 눈치가 빨라 남들이 못 보는 것을 먼저 알아챘고, 조용히 지혜를 나눠주었습니다.','Deep-thinking and perceptive, you noticed what others missed and quietly shared your wisdom.']
+};
+const PAST_TALENT={
+  wood:['무언가를 처음 시작하고 키워내는 힘. 기획과 교육, 사람을 성장시키는 일에서 남다른 재능을 보입니다.','The power to begin and grow things: a gift for planning, teaching and helping people grow.'],
+  fire:['사람의 마음을 움직이는 표현력. 말과 글, 무대와 콘텐츠처럼 나를 드러내는 일에서 빛납니다.','Expressiveness that moves hearts: you shine in speaking, writing, performing and creating content.'],
+  earth:['사람과 일을 하나로 묶는 포용력. 조율과 관리, 살림과 신뢰가 필요한 자리에서 진가를 발휘합니다.','The embrace that binds people and work together: you excel at coordinating, managing and building trust.'],
+  metal:['흐트러진 것을 바로잡는 결단력. 분석과 정리, 기술과 전문 분야에서 날카로운 실력을 보입니다.','The resolve to set things straight: a sharp talent for analysis, organisation and technical expertise.'],
+  water:['보이지 않는 흐름을 읽는 통찰력. 연구와 상담, 기획과 전략처럼 깊이 생각하는 일에 강합니다.','Insight into hidden currents: strong in research, counselling, planning and strategy.']
+};
+const PAST_KARMA={
+  wood:['이번 생의 숙제는 "새로 시작할 용기"입니다. 전생에서 미뤄둔 꿈이 있으니, 완벽하게 준비될 때까지 기다리지 말고 작게라도 먼저 시작해보세요.','This life\'s lesson is the courage to begin. You left a dream unfinished before, so start small instead of waiting until everything is perfect.'],
+  fire:['이번 생의 숙제는 "마음을 표현하는 것"입니다. 전생에서 끝내 하지 못한 말이 있으니, 고마움과 사랑을 아끼지 말고 드러내세요.','This life\'s lesson is to express your heart. There were words you never said before, so don\'t hold back your thanks and love.'],
+  earth:['이번 생의 숙제는 "뿌리를 내리는 것"입니다. 전생에서 떠돌며 살았기에, 이번 생에는 꾸준함과 안정 속에서 큰 복이 자랍니다.','This life\'s lesson is to put down roots. You wandered before, so this time great blessings grow from steadiness and stability.'],
+  metal:['이번 생의 숙제는 "끊고 정리하는 것"입니다. 전생에서 정 때문에 놓지 못한 것들이 있으니, 필요 없는 관계와 습관은 과감히 정리하세요.','This life\'s lesson is to let go and tidy up. Out of affection you held on too long before, so boldly clear away relationships and habits that no longer serve you.'],
+  water:['이번 생의 숙제는 "멈추고 돌아보는 것"입니다. 전생에서 쉼 없이 달렸기에, 이번 생에는 충분히 쉬고 생각할 때 지혜가 열립니다.','This life\'s lesson is to pause and reflect. You ran without rest before, so wisdom opens up when you allow yourself to rest and think.']
+};
+const PAST_ITEM={
+  '갑':['손때 묻은 대패','a well-worn wood plane'],'을':['약초 바구니','a basket of herbs'],'병':['낡은 가면','an old stage mask'],
+  '정':['작은 청동 등잔','a small bronze oil lamp'],'무':['녹슨 성문 열쇠','a rusty gate key'],'기':['커다란 무쇠 솥','a great iron cauldron'],
+  '경':['칼집에 든 검','a sheathed sword'],'신':['은으로 된 세공 도구','silver engraving tools'],'임':['낡은 나침반','a weathered compass'],'계':['별자리 지도','a star chart']
+};
+let currentPast=null;
+function pastAnalyze(profile,name){
+  const dsI=stemIdx(profile.day.stem), ybI=branchIdx(profile.year.branch), mbI=branchIdx(profile.month.branch), dbI=branchIdx(profile.day.branch);
+  const eraIdx=mod(ybI*5+dsI*7+mbI,12);
+  const h=Math.abs(hashSeed(profile.year.stem.h+profile.year.branch.h+profile.month.stem.h+profile.month.branch.h+profile.day.stem.h+profile.day.branch.h));
+  return{
+    profile,name,
+    era:PAST_ERAS[eraIdx],
+    role:PAST_ROLES[profile.day.stem.h],
+    pastGender:(h>>3)%2===0?'female':'male',
+    lives:3+(h%27),
+    nature:profile.day.branch.el,
+    talent:exStrongestEl(profile),
+    karma:exWeakestEl(profile),
+    mate:STEMS[(dsI+5)%10],
+    item:PAST_ITEM[profile.day.stem.h],
+    dbI
+  };
+}
+function renderPast(){
+  if(!currentPast) return;
+  const a=currentPast.a;
+  const en=LANG==='en';
+  const who=currentPast.name?exEsc(currentPast.name)+L('님',''):L('당신','you');
+  document.getElementById('pastTag').textContent=currentPast.isExample?XS('exampleTag'):XS('myTag');
+  const role=a.role[en?1:0];
+  const genderWord=a.pastGender==='female'?L('여성','woman'):L('남성','man');
+  document.getElementById('pastHero').innerHTML=
+    '<div class="ex-hero-card">'+
+      '<div class="ex-kicker">'+(en?(currentPast.name?exEsc(currentPast.name)+', in a past life you were…':'In a past life you were…'):who+'의 전생은…')+'</div>'+
+      '<div style="font-size:48px;line-height:1;margin-top:12px;">'+a.role[2]+'</div>'+
+      '<div class="ex-big">'+(en?role.charAt(0).toUpperCase()+role.slice(1):role)+'</div>'+
+      '<div class="ex-sub">📜 '+a.era[en?1:0]+' · '+genderWord+'</div>'+
+      '<div class="ex-pills"><span class="ex-pill">'+L('환생 횟수 '+a.lives+'번째','Reincarnation no. '+a.lives)+'</span><span class="ex-pill">'+L('일주 ','Day pillar ')+exGzLabel(a.profile.day)+'</span></div>'+
+    '</div>';
+  const story=en
+    ?'You lived in '+a.era[1]+', '+a.era[3]+', as '+role+'. '+PAST_NATURE[a.nature][1]+' Your most treasured possession was '+a.item[1]+', and it is no coincidence that you still feel drawn to things like it today.'
+    :a.era[0]+', '+a.era[2]+'에서 '+who+exJosa(who,'은','는')+' '+role+exJosa(role,'이었','였')+'습니다. '+PAST_NATURE[a.nature][0]+' 가장 아끼던 물건은 '+a.item[0]+exJosa(a.item[0],'이었','였')+'고, 지금도 그런 물건에 괜히 마음이 끌리는 건 우연이 아니에요.';
+  const mateRole=PAST_ROLES[a.mate.h][en?1:0];
+  const mateBody=en
+    ?'In that life you shared your days with '+mateRole+'. That soul is said to return in this life as someone whose day stem is '+exStemLabel(a.mate)+'. If you meet someone who feels strangely familiar from the start, check their birthday.'
+    :'그 시절 '+who+'의 곁에는 '+mateRole+exJosa(mateRole,'이','가')+' 있었습니다. 그 인연은 이번 생에 일간이 '+exStemLabel(a.mate)+'인 사람으로 다시 찾아온다고 해요. 처음 만났는데도 낯설지 않은 사람이 있다면 생일을 한번 물어보세요.';
+  document.getElementById('pastCards').innerHTML=
+    exCard('📖',L('전생 이야기','Your past-life story'),story)+
+    exCard('🎁',L('전생에서 가져온 재능 · '+exElFullClose(a.talent),'Talent carried over · '+exElFullClose(a.talent)),PAST_TALENT[a.talent][en?1:0])+
+    exCard('🧩',L('이번 생의 숙제 · '+exElFullClose(a.karma),'This life\'s lesson · '+exElFullClose(a.karma)),PAST_KARMA[a.karma][en?1:0])+
+    exCard('🔗',L('전생의 인연','A bond from a past life'),mateBody);
+}
+function runPast(isExample,scroll){
+  const b=exReadBirth('past');
+  if(!b.dateVal){ showToast(XS('needDate')); return; }
+  const name=document.getElementById('pastName').value.trim();
+  if(!isExample){ const cur=exLoad()||{}; exSave({birth:Object.assign({},b,{gender:(cur.birth&&cur.birth.gender)||b.gender}),pastName:name}); }
+  currentPast={a:pastAnalyze(exProfileOf(b),name),name,isExample:!!isExample};
+  renderPast();
+  if(scroll) document.getElementById('pastResult').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* =====================================================================
+   4) 길일 찾기
+   ===================================================================== */
+const GILIL_PURPOSES=[
+  {k:'move',i:'🏠',ko:'이사·입주',en:'Moving',
+    tg:{정인:2,편인:1,정재:1,비견:1,편관:-2,겁재:-1},off:{1:2,4:2,8:2,10:2,6:-3,11:-2}},
+  {k:'marry',i:'💍',ko:'결혼·약혼',en:'Wedding / engagement',
+    tg:{정재:2,정관:2,정인:1,식신:1,겁재:-2,상관:-2,편관:-1},off:{8:3,10:2,4:2,2:1,6:-3,7:-2,11:-2}},
+  {k:'open',i:'🏪',ko:'개업·창업',en:'Opening a business',
+    tg:{식신:2,정재:2,편재:2,상관:1,겁재:-2,비견:-1},off:{10:3,8:2,2:2,0:1,11:-3,6:-3}},
+  {k:'contract',i:'✍️',ko:'계약·서명',en:'Contract / signing',
+    tg:{정관:2,정인:2,정재:1,상관:-2,겁재:-2},off:{4:2,8:2,5:2,6:-3,7:-1}},
+  {k:'travel',i:'✈️',ko:'여행·출장',en:'Travel / trip',
+    tg:{식신:2,편재:2,상관:1,편인:1,편관:-1},off:{10:2,8:2,1:1,7:-2,6:-2}},
+  {k:'confess',i:'💌',ko:'고백·소개팅',en:'Confession / first date',
+    tg:{정재:2,정관:2,식신:2,상관:1,겁재:-2,편관:-1},off:{8:2,10:2,2:1,6:-2,11:-2}},
+  {k:'exam',i:'📝',ko:'시험·면접',en:'Exam / interview',
+    tg:{정인:2,정관:2,편인:1,식신:1,상관:-1,겁재:-1},off:{10:2,8:2,4:1,0:1,6:-2,11:-1}},
+  {k:'general',i:'⭐',ko:'중요한 일 (일반)',en:'Any important day',
+    tg:{정인:1,정관:1,정재:1,식신:1,겁재:-1,편관:-1},off:{}}
+];
+/* 건제십이신: (일지 - 월지) mod 12 */
+const OFFICERS=[
+  ['건(建)','Establish','일을 세우고 시작하는 날','a day to set things up'],
+  ['제(除)','Remove','묵은 것을 덜어내는 날','a day to clear out the old'],
+  ['만(滿)','Full','가득 차고 풍성한 날','a day of fullness'],
+  ['평(平)','Balance','무난하고 평평한 날','an even, uneventful day'],
+  ['정(定)','Settle','일이 안정되고 자리잡는 날','a day when things settle'],
+  ['집(執)','Hold','붙잡고 지켜내는 날','a day to hold on'],
+  ['파(破)','Break','깨지고 흩어지는 날','a day when things break'],
+  ['위(危)','Danger','조심스럽고 위태로운 날','a precarious day'],
+  ['성(成)','Success','일이 이루어지는 날','a day when things succeed'],
+  ['수(收)','Receive','거두어들이는 날','a day to harvest'],
+  ['개(開)','Open','막힌 것이 열리는 날','a day when doors open'],
+  ['폐(閉)','Close','닫히고 막히는 날','a day when things close']
+];
+const OFFICER_BASE=[1,1,1,0,2,1,-3,-1,3,1,2,-2];
+let gililPurpose='move';
+let currentGilil=null;
+function gililPurposeObj(){ return GILIL_PURPOSES.find(function(p){ return p.k===gililPurpose; })||GILIL_PURPOSES[0]; }
+function renderGililPurposeRow(){
+  document.getElementById('gililPurposeRow').innerHTML=GILIL_PURPOSES.map(function(p){
+    return '<label class="radio-chip"><input type="radio" name="gililPurpose" value="'+p.k+'"'+(p.k===gililPurpose?' checked':'')+'> <span>'+p.i+' '+(LANG==='en'?p.en:p.ko)+'</span></label>';
+  }).join('');
+}
+function gililScoreDay(me,y,m,d,purpose){
+  const dp=computeFourPillars(y,m,d,12,0,true);
+  const day=dp.day, mb=branchIdx(dp.month.branch), db=branchIdx(day.branch);
+  const myDb=branchIdx(me.day.branch), myYb=branchIdx(me.year.branch), meI=stemIdx(me.day.stem);
+  const off=mod(db-mb,12);
+  let score=OFFICER_BASE[off]+(purpose.off[off]||0);
+  const why=[];
+  const offScore=OFFICER_BASE[off]+(purpose.off[off]||0);
+  if(offScore>=2) why.push(['officer',1,off]); else if(offScore<=-2) why.push(['officer',-1,off]);
+  const tg=tenGod(me.day.stem,day.stem);
+  const tgScore=purpose.tg[tg]||0;
+  score+=tgScore;
+  if(tgScore>=2) why.push(['tg',1,tg]); else if(tgScore<=-2) why.push(['tg',-1,tg]);
+  if(brClash(db,myDb)){ score-=4; why.push(['clashDay',-1]); }
+  if(brClash(db,myYb)&&myYb!==myDb){ score-=2; why.push(['clashYear',-1]); }
+  if(brHarmony(db,myDb)){ score+=2; why.push(['harmony',1]); }
+  else if(brTrine(db,myDb)){ score+=2; why.push(['trine',1]); }
+  if(brHarm(db,myDb)){ score-=1; why.push(['harm',-1]); }
+  if(NOBLE_BRANCHES[meI].indexOf(db)>=0){ score+=2; why.push(['noble',1]); }
+  if(purpose.k==='confess'||purpose.k==='marry'){
+    if(db===doHwaOf(myDb)||db===doHwaOf(myYb)){ score+=2; why.push(['peach',1]); }
+  }
+  const ys=yongshinInfo(me).yongshin;
+  if(day.stem.el===ys){ score+=1; why.push(['yong',1]); }
+  const grade=score>=6?3:(score>=3?2:(score>=-1?1:0));
+  return{y,m,d,pillar:day,off,tg,score,why,grade,wd:new Date(Date.UTC(y,m-1,d)).getUTCDay()};
+}
+function gililWhyLabel(w){
+  switch(w[0]){
+    case 'officer': return L(OFFICERS[w[2]][0]+'일 — '+OFFICERS[w[2]][2],OFFICERS[w[2]][1]+' day — '+OFFICERS[w[2]][3]);
+    case 'tg': return L('그날 천간이 나에게 '+w[2]+'(十神)','The day stem is your '+tgLabel(w[2]));
+    case 'clashDay': return L('내 일지와 충(沖)','Clashes with your day branch');
+    case 'clashYear': return L('내 띠와 충(沖)','Clashes with your year branch');
+    case 'harmony': return L('내 일지와 육합(六合)','Six-harmony with your day branch');
+    case 'trine': return L('내 일지와 삼합(三合)','Three-harmony with your day branch');
+    case 'harm': return L('내 일지와 해(害)','Harm with your day branch');
+    case 'noble': return L('천을귀인(天乙貴人)일','Nobleman day');
+    case 'peach': return L('도화(桃花)일 — 매력 상승','Peach-blossom day — extra charm');
+    case 'yong': return L('나에게 필요한 '+exElFullClose(yongshinInfo(currentGilil.me).yongshin)+' 기운의 날','A day of the '+exElFullClose(yongshinInfo(currentGilil.me).yongshin)+' energy you need');
+  }
+  return '';
+}
+const WD_KO=['일','월','화','수','목','금','토'];
+const WD_EN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function gililDateLabel(o){
+  return LANG==='en'
+    ?new Date(Date.UTC(o.y,o.m-1,o.d)).toLocaleDateString('en-US',{month:'short',day:'numeric',weekday:'short',timeZone:'UTC'})
+    :o.m+'월 '+o.d+'일 ('+WD_KO[o.wd]+')';
+}
+function gililGradeLabel(g){ return [L('흉','Poor'),L('보통','Fair'),L('길','Good'),L('대길','Excellent')][g]; }
+function gililDayRow(o,rank){
+  const icon=rank!==undefined?['🥇','🥈','🥉','4️⃣','5️⃣'][rank]:'⛔';
+  const pills=o.why.map(function(w){ return '<span class="ex-pill '+(w[1]>0?'good':'bad')+'">'+gililWhyLabel(w)+'</span>'; }).join('');
+  return exRow(icon,gililDateLabel(o)+' · '+exGzLabel(o.pillar),'',' <span class="ex-grade g'+o.grade+'">'+gililGradeLabel(o.grade)+'</span>')
+    .replace('</h4>','</h4><div class="ex-pills" style="justify-content:flex-start;margin-top:8px;">'+(pills||'<span class="ex-pill">'+L('특별한 충돌이 없는 무난한 날','A calm day with no clashes')+'</span>')+'</div>');
+}
+function renderGilil(){
+  if(!currentGilil) return;
+  const g=currentGilil;
+  const p=GILIL_PURPOSES.find(function(x){ return x.k===g.purpose; });
+  document.getElementById('gililResultHead').textContent=L(p.i+' '+p.ko+' 길일 TOP 5',p.i+' Top 5 days for '+p.en.toLowerCase());
+  document.getElementById('gililTag').textContent=g.isExample?XS('exampleTag'):XS('myTag');
+  const pool=g.days.filter(function(o){ return !g.weekend||o.wd===0||o.wd===6; });
+  const top=pool.slice().sort(function(a,b){ return b.score-a.score||(a.y-b.y)||(a.m-b.m)||(a.d-b.d); }).slice(0,5);
+  const avoid=g.days.slice().filter(function(o){ return o.grade===0; }).sort(function(a,b){ return a.score-b.score; }).slice(0,3)
+    .sort(function(a,b){ return (a.y-b.y)||(a.m-b.m)||(a.d-b.d); });
+  document.getElementById('gililTop').innerHTML=top.length?top.map(function(o,i){ return gililDayRow(o,i); }).join(''):'<div class="ex-empty">-</div>';
+  document.getElementById('gililAvoid').innerHTML=avoid.length?avoid.map(function(o){ return gililDayRow(o); }).join('')
+    :'<div class="ex-empty">'+L('이 기간에는 크게 피해야 할 날이 없어요.','No days to strongly avoid in this period.')+'</div>';
+  document.getElementById('gililLegend').innerHTML=
+    '<span><i style="background:var(--accent);border-color:var(--accent);"></i>'+gililGradeLabel(3)+'</span>'+
+    '<span><i style="box-shadow:inset 0 0 0 2px var(--wood);"></i>'+gililGradeLabel(2)+'</span>'+
+    '<span><i></i>'+gililGradeLabel(1)+'</span>'+
+    '<span><i style="opacity:0.5;"></i><s>'+gililGradeLabel(0)+'</s></span>';
+  const wdNames=LANG==='en'?WD_EN:WD_KO;
+  let html='';
+  let curKey='';
+  g.days.forEach(function(o){
+    const key=o.y+'-'+o.m;
+    if(key!==curKey){
+      if(curKey){ /* 이전 달 마지막 줄은 그대로 둔다 */ }
+      curKey=key;
+      html+='<div class="ex-cal-month">'+(LANG==='en'?new Date(Date.UTC(o.y,o.m-1,1)).toLocaleDateString('en-US',{year:'numeric',month:'long',timeZone:'UTC'}):o.y+'년 '+o.m+'월')+'</div>';
+      html+=wdNames.map(function(w){ return '<div class="ex-cal-head">'+w+'</div>'; }).join('');
+      for(let i=0;i<o.wd;i++) html+='<div class="ex-cal-cell blank"></div>';
+    }
+    const off=g.weekend&&o.wd!==0&&o.wd!==6;
+    html+='<div class="ex-cal-cell g'+o.grade+(off?' off':'')+'" title="'+exEsc(gililDateLabel(o)+' · '+gililGradeLabel(o.grade))+'"><div class="cd">'+o.d+'</div><div class="cg">'+o.pillar.stem.hj+o.pillar.branch.hj+'</div></div>';
+  });
+  document.getElementById('gililCal').innerHTML=html;
+}
+function runGilil(isExample,scroll){
+  const b=exReadBirth('gilil');
+  if(!b.dateVal){ showToast(XS('needDate')); return; }
+  const startEl=document.getElementById('gililStart');
+  if(!startEl.value) startEl.value=todayKey();
+  const range=parseInt(document.getElementById('gililRange').value,10)||60;
+  const weekend=document.getElementById('gililWeekend').checked;
+  const pr=document.querySelector('input[name="gililPurpose"]:checked');
+  if(pr) gililPurpose=pr.value;
+  if(!isExample){ const cur=exLoad()||{}; exSave({birth:Object.assign({},b,{gender:(cur.birth&&cur.birth.gender)||b.gender}),gililPurpose:gililPurpose,gililRange:range,gililWeekend:weekend}); }
+  const me=exProfileOf(b);
+  const purpose=gililPurposeObj();
+  const[sy,sm,sd]=startEl.value.split('-').map(Number);
+  const base=Date.UTC(sy,sm-1,sd);
+  const days=[];
+  currentGilil={me,purpose:purpose.k,weekend,isExample:!!isExample,days};
+  for(let i=0;i<range;i++){
+    const dt=new Date(base+i*86400000);
+    days.push(gililScoreDay(me,dt.getUTCFullYear(),dt.getUTCMonth()+1,dt.getUTCDate(),purpose));
+  }
+  renderGilil();
+  if(scroll) document.getElementById('gililResult').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* ---------------- 공용: 언어 전환 & 초기화 ---------------- */
+function exApplyI18n(){
+  const dict=EX_STR[LANG];
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    const v=dict[el.getAttribute('data-i18n')];
+    if(v!==undefined) el.textContent=v;
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+    const v=dict[el.getAttribute('data-i18n-ph')];
+    if(v!==undefined) el.placeholder=v;
+  });
+  document.querySelectorAll('[data-ex-date]').forEach(function(el){ el.textContent=todayDateLabel(); });
+  renderGililPurposeRow();
+  const moodEl=document.querySelector('input[name="dreamMood"]:checked');
+  if(moodEl) dreamMood=moodEl.value;
+  renderDreamChips();
+  renderLover(); renderDream(); renderPast(); renderGilil();
+}
+exBuildBirthFields();
+
+document.getElementById('loverForm').addEventListener('submit',function(e){ e.preventDefault(); runLover(false,true); });
+document.getElementById('dreamForm').addEventListener('submit',function(e){ e.preventDefault(); runDream(true); });
+document.getElementById('pastForm').addEventListener('submit',function(e){ e.preventDefault(); runPast(false,true); });
+document.getElementById('gililForm').addEventListener('submit',function(e){ e.preventDefault(); runGilil(false,true); });
+document.getElementById('dreamChips').addEventListener('click',function(e){
+  const btn=e.target.closest('.ex-chip');
+  if(!btn) return;
+  const ta=document.getElementById('dreamText');
+  const word=btn.getAttribute('data-word');
+  ta.value=(ta.value.trim()?ta.value.trim()+(LANG==='en'?', ':', '):'')+word;
+  btn.classList.add('on');
+});
+document.querySelectorAll('.ex-clear').forEach(function(a){
+  a.addEventListener('click',function(e){ e.preventDefault(); exClearSaved(); });
+});
+document.querySelectorAll('.ex-copy').forEach(function(btn){
+  btn.addEventListener('click',function(){ exCopy(btn.getAttribute('data-target')); });
+});
+
+function exInit(){
+  const saved=exLoad();
+  let birth=saved&&saved.birth&&saved.birth.dateVal?saved.birth:null;
+  let isExample=false;
+  if(!birth){
+    const sj=loadLastInput();
+    if(sj&&sj.dateVal) birth={dateVal:sj.dateVal,timeVal:sj.timeVal||'',hourUnknown:!!sj.hourUnknown,tzOffset:sj.tzOffset,gender:sj.gender};
+  }
+  if(!birth){ birth=EX_EXAMPLE_BIRTH; isExample=true; }
+  ['lover','past','gilil'].forEach(function(p){ exFillBirth(p,birth); });
+  if(saved){
+    if(saved.loverName) document.getElementById('loverName').value=saved.loverName;
+    if(saved.pastName) document.getElementById('pastName').value=saved.pastName;
+    if(saved.gililPurpose&&GILIL_PURPOSES.some(function(p){ return p.k===saved.gililPurpose; })) gililPurpose=saved.gililPurpose;
+    if(saved.gililRange) document.getElementById('gililRange').value=String(saved.gililRange);
+    document.getElementById('gililWeekend').checked=!!saved.gililWeekend;
+  }
+  renderGililPurposeRow();
+  document.getElementById('gililStart').value=todayKey();
+  runLover(isExample); runPast(isExample); runGilil(isExample);
+}
+
 /* ================= 초기 로딩 ================= */
 try{
   const savedLang=localStorage.getItem(LANG_KEY);
@@ -6846,6 +8112,7 @@ applyStaticI18n();
 })();
 
 initVisitorCounter();
+exInit();
 
 document.getElementById('fTarotName').value=loadTarotName();
 
